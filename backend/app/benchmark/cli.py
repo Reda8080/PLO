@@ -29,7 +29,7 @@ def main() -> None:
     ap.add_argument("--config", required=True)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
-    cfg = yaml.safe_load(_resolve(args.config).read_text())
+    cfg = yaml.safe_load(_resolve(args.config).read_text(encoding="utf-8"))
     instances = []
     for d in cfg["datasets"]:
         ds = load_json(_resolve(d["file"])) if "file" in d else generate(GeneratorParams(**d["generate"]))

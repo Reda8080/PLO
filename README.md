@@ -18,6 +18,17 @@ Gantt / time–distance charts, Pareto fronts, SimPy stochastic simulation, benc
 
 Requirements: Python ≥ 3.11 and Node.js ≥ 18.
 
+### Windows (PowerShell)
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass   # allow scripts in this window only
+.\run_local.ps1 setup    # creates .venv, installs backend + frontend deps, copies .env.example
+.\run_local.ps1 dev      # API in a new window on http://localhost:8000, UI on http://localhost:5173
+.\run_local.ps1 prod     # single process: API + built UI on http://127.0.0.1:8000
+```
+
+### Linux / macOS / Git Bash
+
 ```bash
 ./run_local.sh setup     # creates .venv, installs backend + frontend deps, copies .env.example
 ./run_local.sh dev       # API on http://localhost:8000 (docs at /docs), UI on http://localhost:5173
