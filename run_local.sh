@@ -43,7 +43,7 @@ case "${1:-dev}" in
   test)
     activate
     (cd "$ROOT/backend" && pytest -q)
-    (cd "$ROOT/frontend" && npm test -- --run)
+    (cd "$ROOT/frontend" && npm test)
     ;;
   *)
     echo "usage: $0 {setup|dev|prod|test}" >&2; exit 2 ;;

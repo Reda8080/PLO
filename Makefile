@@ -12,7 +12,7 @@ test-backend:
 	cd backend && ../$(PY) -m pytest -q --cov=app
 
 test-frontend:
-	cd frontend && npm test -- --run
+	cd frontend && npm test
 
 lint:
 	cd backend && ../$(PY) -m ruff check app tests
