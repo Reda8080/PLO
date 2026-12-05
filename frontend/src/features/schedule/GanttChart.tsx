@@ -3,7 +3,7 @@ import clsx from 'clsx';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Icon } from '../../components/ui/Icon';
 import { fmtHMS } from '../../lib/format';
-import { DELAY_COLOR } from '../../lib/palette';
+import { DELAY_COLOR, timeTicks } from '../../lib/palette';
 
 export interface GanttLane {
   id: string;
@@ -108,7 +108,7 @@ export function GanttChart({
   }, [rows]);
 
   const x = useMemo(() => scaleLinear().domain(view).range([0, plotW]), [view, plotW]);
-  const ticks = x.ticks(Math.max(2, Math.floor(plotW / 90)));
+  const ticks = timeTicks(view[0], view[1], Math.max(2, Math.floor(plotW / 90)));
 
   const fullSpan = Math.max(1, t1 - t0);
   const clampView = useCallback(
@@ -198,7 +198,7 @@ export function GanttChart({
 
   const fmtTick = (t: number) => {
     const s = fmtHMS(t);
-    return view[1] - view[0] > 3 * 3600 ? s.slice(0, 5) : s;
+    return s.endsWith(':00') && ticks.every((t) => t % 60 === 0) ? s.slice(0, 5) : s;
   };
   const clipId = useMemo(() => `gclip-${Math.random().toString(36).slice(2, 8)}`, []);
 
@@ -239,7 +239,7 @@ export function GanttChart({
           ))}
         </g>
         <text x={4} y={AXIS_H - 10} fontSize={10} fill="#64748b">
-          time (HH:MM:SS)
+          time
         </text>
       </svg>
       <div
@@ -344,6 +344,9 @@ export function GanttChart({
                     >
                       <title>{b.label ?? b.id}</title>
                     </rect>
+                    {b.delayed && (
+                      <rect x={bx - 1} y={li * laneHeight + laneHeight - 3} width={bw + 2} height={2.5} fill={DELAY_COLOR} pointerEvents="none" />
+                    )}
                     {b.delayed && bw > 6 && (
                       <polygon
                         points={`${bx + bw - 6},${li * laneHeight + 3} ${bx + bw},${li * laneHeight + 3} ${bx + bw},${li * laneHeight + 9}`}

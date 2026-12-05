@@ -21,7 +21,7 @@ export function Sidebar() {
     <nav
       aria-label="Main navigation"
       className={clsx(
-        'flex shrink-0 flex-col border-r border-slate-200 bg-white transition-[width] duration-150',
+        'sticky top-0 flex h-screen shrink-0 flex-col border-r border-slate-200 bg-white transition-[width] duration-150',
         collapsed ? 'w-14' : 'w-56',
       )}
     >

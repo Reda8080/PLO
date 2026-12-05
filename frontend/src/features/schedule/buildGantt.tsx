@@ -1,6 +1,6 @@
 import type { Mode, ScheduleEntry } from '../../api/types';
 import { fmtDelay, fmtHMS } from '../../lib/format';
-import { OKABE_ITO } from '../../lib/palette';
+import { TYPE_PALETTE } from '../../lib/palette';
 import type { GanttBar, GanttLane } from './GanttChart';
 
 export type LaneMode = 'resource' | 'vehicle';
@@ -9,7 +9,7 @@ export const DELAY_THRESHOLD_S: Record<Mode, number> = { railway: 180, urban: 12
 
 export function typeColors(types: string[]): Record<string, string> {
   const uniq = [...new Set(types)].sort();
-  return Object.fromEntries(uniq.map((t, i) => [t, OKABE_ITO[i % OKABE_ITO.length]]));
+  return Object.fromEntries(uniq.map((t, i) => [t, TYPE_PALETTE[i % TYPE_PALETTE.length]]));
 }
 
 function naturalCmp(a: string, b: string) {

@@ -23,10 +23,9 @@ export class ApiError extends Error {
     const parts = this.details
       .map((d) => {
         if (d && typeof d === 'object' && 'msg' in d) {
-          const loc = Array.isArray((d as { loc?: unknown[] }).loc)
-            ? (d as { loc: unknown[] }).loc.filter((x) => x !== 'body').join('.')
-            : '';
-          return loc ? `${loc}: ${(d as { msg: string }).msg}` : (d as { msg: string }).msg;
+          const item = d as { msg: unknown; loc?: unknown };
+          const loc = Array.isArray(item.loc) ? item.loc.filter((x) => x !== 'body').join('.') : '';
+          return loc ? `${loc}: ${String(item.msg)}` : String(item.msg);
         }
         return typeof d === 'string' ? d : '';
       })

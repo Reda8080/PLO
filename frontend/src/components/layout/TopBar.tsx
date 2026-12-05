@@ -7,7 +7,7 @@ import { ModeSwitch } from './ModeSwitch';
 export function TopBar() {
   const toggle = useUiStore((s) => s.toggleSidebar);
   return (
-    <header className="flex h-14 shrink-0 items-center gap-3 border-b border-slate-200 bg-white px-4">
+    <header className="sticky top-0 z-30 flex h-14 shrink-0 items-center gap-3 border-b border-slate-200 bg-white/95 px-4 backdrop-blur">
       <button
         type="button"
         onClick={toggle}

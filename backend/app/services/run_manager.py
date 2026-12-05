@@ -155,8 +155,8 @@ class RunManager:
                 db.execute(update(RunRow).where(RunRow.id == run_id).values(
                     status="failed", error=f"{type(exc).__name__}: {exc}", finished_at=_now()))
                 db.commit()
-            self.bus.publish(run_id, {"type": "failed", "run_id": run_id, "message": str(exc),
-                                      "trace": traceback.format_exc(limit=3)}, force=True)
+            log.error("run %s failed:\n%s", run_id, traceback.format_exc())
+            self.bus.publish(run_id, {"type": "failed", "run_id": run_id, "message": str(exc)}, force=True)
         finally:
             self.tokens.pop(run_id, None)
 

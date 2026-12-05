@@ -157,7 +157,7 @@ function RunHeader({ run: r }: { run: Run }) {
       <InlineError error={rerun.error} />
       {r.status === 'completed' && (
         <Card padded>
-          <dl className="grid grid-cols-2 gap-4 text-sm md:grid-cols-4 xl:grid-cols-8" data-testid="run-summary">
+          <dl className="grid grid-cols-[repeat(auto-fill,minmax(170px,1fr))] gap-4 text-sm" data-testid="run-summary">
             <Metric label="Runtime" value={fmtDuration(r.runtime_s)} />
             <Metric label="Evaluations" value={fmtNum(r.evals, 0)} sub={`${r.iterations ?? '—'} iterations`} />
             {enabled.map((o) => {

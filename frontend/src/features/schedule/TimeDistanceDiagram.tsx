@@ -2,6 +2,7 @@ import { scaleLinear } from 'd3-scale';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { TimeDistance } from '../../api/types';
 import { fmtHMS } from '../../lib/format';
+import { timeTicks } from '../../lib/palette';
 import { typeColors } from './buildGantt';
 
 /** Railway time–distance (string-line) diagram: one polyline per train, colour by type, dashed = delayed. */
@@ -25,11 +26,10 @@ export function TimeDistanceDiagram({ data, height = 420, width: fixedWidth }: {
   const maxD = Math.max(1, ...data.stations.map((s) => s.d));
   const x = scaleLinear()
     .domain([Math.min(...allT), Math.max(...allT)])
-    .range([0, iw])
-    .nice();
+    .range([0, iw]);
   const y = scaleLinear().domain([0, maxD]).range([0, ih]);
   const colors = useMemo(() => typeColors(data.series.map((s) => s.type)), [data]);
-  const ticks = x.ticks(Math.max(2, Math.floor(iw / 90)));
+  const ticks = timeTicks(x.domain()[0], x.domain()[1], Math.max(2, Math.floor(iw / 90)));
   return (
     <div ref={ref} className="w-full" data-testid="time-distance">
       <svg width={width} height={height} role="img" aria-label={`Time–distance diagram for ${data.series.length} trains`}>

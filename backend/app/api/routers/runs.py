@@ -98,6 +98,8 @@ async def run_events(run_id: str, request: Request, db: Session = Depends(get_db
             last = bus.last(run_id)
             if last:
                 yield f"data: {json.dumps(last, default=str)}\n\n"
+                if last.get("type") in TERMINAL:
+                    return
             while True:
                 if await request.is_disconnected():
                     break

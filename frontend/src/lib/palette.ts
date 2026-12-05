@@ -45,3 +45,18 @@ export function riskColor(v: number): string {
   }
   return 'rgb(213,94,0)';
 }
+
+/** Palette for vehicle types — excludes vermillion/orange, which are reserved for delay highlighting. */
+export const TYPE_PALETTE = ['#0072B2', '#009E73', '#CC79A7', '#56B4E9', '#999999', '#F0E442', '#000000'];
+
+const NICE_STEPS = [1, 2, 5, 10, 15, 30, 60, 120, 300, 600, 900, 1800, 3600, 7200, 10800, 21600, 43200, 86400];
+
+/** Human-friendly time ticks (seconds) for a [t0, t1] domain. */
+export function timeTicks(t0: number, t1: number, target: number): number[] {
+  const span = Math.max(1, t1 - t0);
+  const raw = span / Math.max(1, target);
+  const step = NICE_STEPS.find((s) => s >= raw) ?? 86400;
+  const out: number[] = [];
+  for (let t = Math.ceil(t0 / step) * step; t <= t1; t += step) out.push(t);
+  return out;
+}

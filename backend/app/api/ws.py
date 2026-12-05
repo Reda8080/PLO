@@ -28,11 +28,10 @@ async def run_ws(ws: WebSocket, run_id: str):
         last = bus.last(run_id)
         if last:
             await ws.send_text(json.dumps(last, default=str))
-        while True:
+        while not (last and last.get("type") in TERMINAL):
             ev = await q.get()
             await ws.send_text(json.dumps(ev, default=str))
-            if ev.get("type") in TERMINAL:
-                break
+            last = ev
         await ws.close()
     except WebSocketDisconnect:
         pass
