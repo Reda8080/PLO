@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here (Keep a Changelog style).
 
+## [Unreleased]
+
+### Added
+- **Map playback** tab on the run page: OpenStreetMap (Leaflet) animation of the optimized schedule, a simulated replay, or another run's schedule (e.g. FCFS), with delay-coloured vehicles, live stats, speed control and city placement.
+- Optional WGS84 `lat`/`lon` on dataset nodes (JSON/CSV), returned by `GET /networks/{id}/graph`.
+
+### Fixed
+- Simulation trace now records every stop of every vehicle, including the final arrival (was capped at 3,000 events and missed the terminus).
+
 ## [0.1.0] — MVP (Stage A, Phases 0–16) — 2026-12-05
 
 ### Added

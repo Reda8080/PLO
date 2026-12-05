@@ -135,6 +135,9 @@ class ScheduleSimulator:
                     ex_dir[(l, q)] = leg.direction
                     entered[(l, q)].succeed()
                     out.append((arrival, departure))
+                    if keep_trace and len(trace) < 20000:
+                        trace.append({"vehicle": vid, "stop": k, "node": s.node_id, "arrival_s": round(arrival, 1),
+                                      "departure_s": round(departure, 1)})
                     run = leg.running_time_s + pert.extra(rng, pert.running_mean_s) + pert.incident(rng)
                     yield env.timeout(run)
                     if q > 0 and ex_dir[(l, q - 1)] == leg.direction:
@@ -144,13 +147,13 @@ class ScheduleSimulator:
                             yield ev
                     ex_time[(l, q)] = env.now
                     exited[(l, q)].succeed()
-                    if keep_trace and len(trace) < 3000:
-                        trace.append({"vehicle": vid, "stop": k, "node": s.node_id, "arrival_s": round(arrival, 1),
-                                      "departure_s": round(departure, 1)})
                 else:
                     released[(r, p)].succeed()
                     rel_time[(r, p)] = env.now
                     out.append((arrival, env.now))
+                    if keep_trace and len(trace) < 20000:
+                        trace.append({"vehicle": vid, "stop": k, "node": s.node_id, "arrival_s": round(arrival, 1),
+                                      "departure_s": round(env.now, 1)})
             times[vid] = out
 
         for vid in self.by_v:

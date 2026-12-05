@@ -211,6 +211,9 @@ export interface GraphNode {
   kind: string;
   x: number;
   y: number;
+  /** Optional WGS84 coordinates (map view). */
+  lat?: number | null;
+  lon?: number | null;
   security_risk: number;
   resources: string[];
 }
@@ -376,6 +379,8 @@ export interface Simulation {
   error: string | null;
   created_at: string;
   metric_basis: string;
+  /** Stop-level event trace of replication 1 (only on GET /simulations/{id}). */
+  trace?: { vehicle: string; stop: number; node: string; arrival_s: number; departure_s: number }[] | null;
 }
 
 export type BenchmarkAlgorithm = 'fcfs' | 'hho' | 'ga' | 'dhho';

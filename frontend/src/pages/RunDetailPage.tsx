@@ -9,6 +9,7 @@ import { Badge, Button, Card, EmptyState, ErrorState, InlineError, LoadingState,
 import { Icon } from '../components/ui/Icon';
 import { ConvergenceChart } from '../features/convergence/ConvergenceChart';
 import { ExportMenu } from '../features/export/ExportMenu';
+import { MapPlayback } from '../features/map/MapPlayback';
 import { RunProgressCard } from '../features/optimization/RunProgressCard';
 import { ParetoScatter } from '../features/pareto/ParetoScatter';
 import { rerunPayload } from '../features/runs/rerun';
@@ -21,6 +22,7 @@ import { fmtDate, fmtDuration, fmtNum, OBJECTIVE_SHORT, shortId } from '../lib/f
 
 const TABS = [
   { id: 'schedule', label: 'Schedule' },
+  { id: 'map', label: 'Map playback' },
   { id: 'pareto', label: 'Pareto front' },
   { id: 'convergence', label: 'Convergence' },
   { id: 'safety', label: 'Safety & security' },
@@ -96,6 +98,7 @@ export function RunDetailPage() {
           </div>
           <TabPanel id={tab} idPrefix="run">
             {tab === 'schedule' && <ScheduleTab runId={id} solutionId={selected.id} isBest={selected.id === best?.id} />}
+            {tab === 'map' && <MapPlayback run={r} solutionId={selected.id} isBest={selected.id === best?.id} />}
             {tab === 'pareto' && <ParetoTab run={r} selectedId={selected.id} onSelect={(sid) => setParam('solution', String(sid))} multi={multi} />}
             {tab === 'convergence' && <ConvergenceTab runId={id} objectives={objNames} multi={multi} />}
             {tab === 'safety' && <SafetyPanel datasetId={r.dataset_id} solutionId={selected.id} />}

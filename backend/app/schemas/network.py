@@ -41,6 +41,8 @@ class GraphNode(BaseModel):
     kind: str
     x: float
     y: float
+    lat: float | None = None
+    lon: float | None = None
     security_risk: float
     resources: list[str]
 

@@ -49,7 +49,7 @@ in `data/samples/`.
    import a JSON file / CSV ZIP bundle (format: `docs/model.md`, examples in `data/samples/`).
 2. **Optimize**: choose an algorithm (DHHO recommended), objectives (time only, weighted, ε-constraint
    or Pareto), budget and seed; follow live progress over WebSocket.
-3. **Results**: Gantt chart per resource, time–distance diagram (railway) or headway chart (urban),
+3. **Results**: OpenStreetMap playback of the vehicles moving through the network, Gantt chart per resource, time–distance diagram (railway) or headway chart (urban),
    KPIs (delay, punctuality, utilization, safety compliance), Pareto front with the knee point.
 4. **Simulate** a schedule under stochastic disturbances, **compare** runs, run **benchmarks**
    (Wilcoxon tests), and **export** CSV / JSON.

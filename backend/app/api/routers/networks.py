@@ -98,6 +98,7 @@ def network_graph(nid: int, db: Session = Depends(get_db)):
         res.setdefault(r["node"], []).append(r["code"])
     return {"network_id": nid, "mode": row.mode,
             "nodes": [{"id": n["code"], "label": n.get("name") or n["code"], "kind": n["kind"], "x": n["x"], "y": n["y"],
+                       "lat": n.get("lat"), "lon": n.get("lon"),
                        "security_risk": n.get("security_risk", 0.0), "resources": res.get(n["code"], [])} for n in c["nodes"]],
             "edges": [{"id": l["code"], "source": l["from_node"], "target": l["to_node"], "single_track": l["single_track"],
                        "length_m": l["length_m"], "capacity": l["capacity"], "headway_s": l["headway_s"],

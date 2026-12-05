@@ -47,6 +47,12 @@ The network is drawn as an interactive graph:
   - a Gantt chart by resource or by vehicle, with delayed bars highlighted;
   - a **time–distance diagram** (railway) or a **headway regularity** chart (urban);
   - a per-vehicle delay table.
+- **Map playback (OpenStreetMap)**: animates every train or bus moving through the network on an OpenStreetMap background.
+  - **Schedule to play**: this run's optimized plan, a **simulated replay** of it (create one in the *Simulation* tab first), or the plan of another completed run on the same dataset (e.g. the FCFS baseline). Switching between them shows the effect of optimization and of disturbances.
+  - **Vehicle colour** shows the current delay: green ≤ 1 min, orange up to the punctuality threshold, red beyond it. Hover over a vehicle, station or link for details.
+  - **Controls**: Play / Pause, Reset, time slider, speed (×10 … ×600). The side panel shows live counts (on the network, moving, at stations, finished), the mean current delay, and the most delayed vehicles.
+  - **Placement**: if the dataset's nodes carry `lat`/`lon`, they are placed exactly. Otherwise the metric layout is projected at true scale around the city chosen in *Place network in*. **Move network** lets you click anywhere on the map instead. Without real coordinates, links are drawn as straight lines, not along streets.
+  - The map tiles need an internet connection (tile.openstreetmap.org); everything else works offline.
 - **Pareto** (MOHHO): pick the X/Y objectives. The knee point and the FCFS reference are marked. Clicking a point selects that schedule for the other tabs.
 - **Convergence**: best and mean objective per iteration (plus hypervolume for MOHHO).
 - **Safety**: HC-1…HC-10 compliance from the independent validator, safety and security indicators, and any violations. Stored optimized schedules always have zero violations.

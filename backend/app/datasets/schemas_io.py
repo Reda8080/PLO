@@ -22,6 +22,8 @@ class NodeIO(_M):
     kind: NodeKind
     x: float = 0.0
     y: float = 0.0
+    lat: float | None = Field(None, ge=-90, le=90, description="WGS84 latitude (optional, for the map view)")
+    lon: float | None = Field(None, ge=-180, le=180, description="WGS84 longitude (optional, for the map view)")
     security_risk: float = Field(0.0, ge=0, le=1)
     crowd_threshold: int | None = Field(None, ge=0)
 
