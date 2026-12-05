@@ -14,7 +14,9 @@ target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP"]
-ignore = ["E501", "B008"]
+# E741: l/I names follow the maths notation (links); B905: zip lengths are equal by construction;
+# B007/B023: unused unpacked names and closures consumed inside the same loop iteration are intentional.
+ignore = ["E501", "B008", "E741", "B905", "B007", "B023"]
 
 [tool.coverage.run]
 source = ["app"]

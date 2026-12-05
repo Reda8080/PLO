@@ -35,9 +35,15 @@ def _out(db: Session, r: DatasetRow, include: bool = True, warnings: list[str] |
     return d
 
 
-def _check_size(ds: DatasetFile) -> None:
-    if len(ds.vehicles) > get_settings().max_vehicles:
-        raise ValidationError(f"too many vehicles (max {get_settings().max_vehicles})")
+def _settings(request: Request | None):
+    st = getattr(getattr(request, "app", None), "state", None)
+    return getattr(st, "settings", None) or get_settings()
+
+
+def _check_size(ds: DatasetFile, request: Request | None = None) -> None:
+    mx = _settings(request).max_vehicles
+    if len(ds.vehicles) > mx:
+        raise ValidationError(f"too many vehicles (max {mx})")
 
 
 @router.get("", response_model=Page[DatasetSummary])
@@ -76,10 +82,11 @@ def generate_dataset(payload: GenerateDatasetIn, db: Session = Depends(get_db)):
 
 @router.post("/import", response_model=DatasetOut, status_code=201)
 async def import_dataset(request: Request, file: UploadFile = File(...), db: Session = Depends(get_db)):
-    limit = int(get_settings().max_upload_mb * 1024 * 1024)
+    max_mb = _settings(request).max_upload_mb
+    limit = int(max_mb * 1024 * 1024)
     content = await file.read(limit + 1)
     if len(content) > limit:
-        raise PayloadTooLargeError(f"upload exceeds {get_settings().max_upload_mb} MB")
+        raise PayloadTooLargeError(f"upload exceeds {max_mb} MB")
     name = (file.filename or "").lower()
     if name.endswith(".zip"):
         ds = load_zip(content)
@@ -87,7 +94,7 @@ async def import_dataset(request: Request, file: UploadFile = File(...), db: Ses
         ds = load_json(content)
     else:
         raise DatasetFormatError("upload a .json dataset or a .zip CSV bundle")
-    _check_size(ds)
+    _check_size(ds, request)
     row, warnings = svc.save_dataset_file(db, ds, "imported")
     return _out(db, row, include=False, warnings=warnings)
 

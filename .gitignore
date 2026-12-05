@@ -15,3 +15,5 @@ frontend/dist/
 frontend/test-results/
 frontend/playwright-report/
 .env
+*.db-shm
+*.db-wal

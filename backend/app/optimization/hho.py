@@ -88,7 +88,7 @@ class HarrisHawksOptimizer:
         self.rng = make_rng(seed)
         term = Termination(params, problem, cancel)
         self._setup(problem, params, self.rng)
-        lb, ub, dim = problem.lb, problem.ub, problem.dim
+        lb, ub = problem.lb, problem.ub
         X = self._initial_population(params)
         F = [self._eval(x) for x in X]
         history: list[HistoryPoint] = []

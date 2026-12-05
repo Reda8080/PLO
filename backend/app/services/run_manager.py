@@ -21,10 +21,15 @@ from app.db.models import (
     ScheduleEntryRow,
     SimulationRow,
     SolutionRow,
-    ViolationRow,
 )
 from app.db.session import session_factory
-from app.exceptions import CapacityError, ConflictError, InfeasibleScheduleError, NotFoundError, ValidationError
+from app.exceptions import (
+    CapacityError,
+    ConflictError,
+    InfeasibleScheduleError,
+    NotFoundError,
+    ValidationError,
+)
 from app.optimization import registry
 from app.optimization.base import CancelToken, ProgressEvent
 from app.safety.repair import apply_policy

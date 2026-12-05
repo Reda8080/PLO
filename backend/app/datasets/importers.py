@@ -25,6 +25,8 @@ def load_json(source: str | Path | bytes | dict) -> DatasetFile:
             data = source
         elif isinstance(source, bytes):
             data = json.loads(source.decode("utf-8"))
+        elif isinstance(source, str) and source.lstrip().startswith("{"):
+            data = json.loads(source)
         else:
             data = json.loads(Path(source).read_text(encoding="utf-8"))
         return DatasetFile.model_validate(data)
@@ -43,10 +45,14 @@ def load_csv_bundle(frames: dict[str, pd.DataFrame], meta: dict) -> DatasetFile:
     missing = [f for f in CSV_FILES if f not in frames and f != "resources"]
     if missing:
         raise DatasetFormatError(f"CSV bundle missing files: {', '.join(m + '.csv' for m in missing)}")
-    stops = _records(frames["route_stops"])
+    by_vehicle: dict[str, list[dict]] = {}
+    for s in _records(frames["route_stops"]):
+        if "vehicle" not in s or "seq" not in s:
+            raise DatasetFormatError("route_stops.csv needs 'vehicle' and 'seq' columns")
+        by_vehicle.setdefault(str(s["vehicle"]), []).append(s)
     vehicles = []
     for v in _records(frames["vehicles"]):
-        route = sorted([s for s in stops if str(s["vehicle"]) == str(v["code"])], key=lambda s: int(s["seq"]))
+        route = sorted(by_vehicle.get(str(v["code"]), []), key=lambda s: int(s["seq"]))
         for s in route:
             s.pop("vehicle", None)
             s.pop("seq", None)
