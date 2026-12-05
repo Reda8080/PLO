@@ -1,0 +1,4409 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "HawkFlow \u2014 Safety-Aware Multi-Objective HHO Scheduling API",
+  "description": "Urban & railway transportation scheduling with Harris Hawks Optimization. Safety/security indicators are model-based, not certified assessments.",
+  "version": "0.1.0"
+ },
+ "paths": {
+  "/api/v1/health": {
+   "get": {
+    "tags": [
+     "health"
+    ],
+    "summary": "Health",
+    "operationId": "health_api_v1_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": true,
+         "type": "object",
+         "title": "Response Health Api V1 Health Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "List Networks",
+    "operationId": "list_networks_api_v1_networks_get",
+    "parameters": [
+     {
+      "name": "mode",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Mode"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 50,
+       "title": "Limit"
+      }
+     },
+     {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 0,
+       "title": "Offset"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Page_NetworkSummary_"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Create Network",
+    "operationId": "create_network_api_v1_networks_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/NetworkIn"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/NetworkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{nid}": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Get Network",
+    "operationId": "get_network_api_v1_networks__nid__get",
+    "parameters": [
+     {
+      "name": "nid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Nid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/NetworkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "put": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Replace Network",
+    "operationId": "replace_network_api_v1_networks__nid__put",
+    "parameters": [
+     {
+      "name": "nid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Nid"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/NetworkIn"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/NetworkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Delete Network",
+    "operationId": "delete_network_api_v1_networks__nid__delete",
+    "parameters": [
+     {
+      "name": "nid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Nid"
+      }
+     }
+    ],
+    "responses": {
+     "204": {
+      "description": "Successful Response"
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/networks/{nid}/graph": {
+   "get": {
+    "tags": [
+     "networks"
+    ],
+    "summary": "Network Graph",
+    "operationId": "network_graph_api_v1_networks__nid__graph_get",
+    "parameters": [
+     {
+      "name": "nid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Nid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/GraphOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets": {
+   "get": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "List Datasets",
+    "operationId": "list_datasets_api_v1_datasets_get",
+    "parameters": [
+     {
+      "name": "mode",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Mode"
+      }
+     },
+     {
+      "name": "network_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Network Id"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 100,
+       "title": "Limit"
+      }
+     },
+     {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 0,
+       "title": "Offset"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Page_DatasetSummary_"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Create Dataset",
+    "operationId": "create_dataset_api_v1_datasets_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/DatasetIn"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DatasetOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets/generate": {
+   "post": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Generate Dataset",
+    "operationId": "generate_dataset_api_v1_datasets_generate_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/GenerateDatasetIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "201": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DatasetOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets/import": {
+   "post": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Import Dataset",
+    "operationId": "import_dataset_api_v1_datasets_import_post",
+    "requestBody": {
+     "content": {
+      "multipart/form-data": {
+       "schema": {
+        "$ref": "#/components/schemas/Body_import_dataset_api_v1_datasets_import_post"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "201": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DatasetOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets/{did}": {
+   "get": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Get Dataset",
+    "operationId": "get_dataset_api_v1_datasets__did__get",
+    "parameters": [
+     {
+      "name": "did",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Did"
+      }
+     },
+     {
+      "name": "include",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": "vehicles",
+       "title": "Include"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DatasetOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Delete Dataset",
+    "operationId": "delete_dataset_api_v1_datasets__did__delete",
+    "parameters": [
+     {
+      "name": "did",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Did"
+      }
+     }
+    ],
+    "responses": {
+     "204": {
+      "description": "Successful Response"
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets/{did}/file": {
+   "get": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Download Dataset",
+    "operationId": "download_dataset_api_v1_datasets__did__file_get",
+    "parameters": [
+     {
+      "name": "did",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Did"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/datasets/{did}/validate": {
+   "get": {
+    "tags": [
+     "datasets"
+    ],
+    "summary": "Validate Dataset",
+    "operationId": "validate_dataset_api_v1_datasets__did__validate_get",
+    "parameters": [
+     {
+      "name": "did",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Did"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ValidationOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/algorithms": {
+   "get": {
+    "tags": [
+     "algorithms"
+    ],
+    "summary": "List Algorithms",
+    "operationId": "list_algorithms_api_v1_algorithms_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/AlgorithmOut"
+         },
+         "type": "array",
+         "title": "Response List Algorithms Api V1 Algorithms Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/algorithms/{name}/schema": {
+   "get": {
+    "tags": [
+     "algorithms"
+    ],
+    "summary": "Algorithm Schema",
+    "operationId": "algorithm_schema_api_v1_algorithms__name__schema_get",
+    "parameters": [
+     {
+      "name": "name",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Name"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Algorithm Schema Api V1 Algorithms  Name  Schema Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs": {
+   "post": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "Create Run",
+    "operationId": "create_run_api_v1_runs_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/RunCreate"
+       }
+      }
+     }
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/RunOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "List Runs",
+    "operationId": "list_runs_api_v1_runs_get",
+    "parameters": [
+     {
+      "name": "dataset_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Dataset Id"
+      }
+     },
+     {
+      "name": "algorithm",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Algorithm"
+      }
+     },
+     {
+      "name": "status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Status"
+      }
+     },
+     {
+      "name": "mode",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Mode"
+      }
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 50,
+       "title": "Limit"
+      }
+     },
+     {
+      "name": "offset",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 0,
+       "title": "Offset"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Page_RunOut_"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}": {
+   "get": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "Read Run",
+    "operationId": "read_run_api_v1_runs__run_id__get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/RunOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "delete": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "Delete Run",
+    "operationId": "delete_run_api_v1_runs__run_id__delete",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "204": {
+      "description": "Successful Response"
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/cancel": {
+   "post": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "Cancel Run",
+    "operationId": "cancel_run_api_v1_runs__run_id__cancel_post",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/RunOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/events": {
+   "get": {
+    "tags": [
+     "runs"
+    ],
+    "summary": "Run Events",
+    "description": "Server-sent events fallback for progress monitoring.",
+    "operationId": "run_events_api_v1_runs__run_id__events_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/solutions": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "List Solutions",
+    "operationId": "list_solutions_api_v1_runs__run_id__solutions_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     },
+     {
+      "name": "pareto_only",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean",
+       "default": false,
+       "title": "Pareto Only"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "$ref": "#/components/schemas/SolutionOut"
+         },
+         "title": "Response List Solutions Api V1 Runs  Run Id  Solutions Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/solutions/{solution_id}/schedule": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "Solution Schedule",
+    "operationId": "solution_schedule_api_v1_runs__run_id__solutions__solution_id__schedule_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     },
+     {
+      "name": "solution_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Solution Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScheduleOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/schedule": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "Solution Schedule",
+    "operationId": "solution_schedule_api_v1_runs__run_id__schedule_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     },
+     {
+      "name": "solution_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Solution Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScheduleOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/pareto": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "Pareto",
+    "operationId": "pareto_api_v1_runs__run_id__pareto_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ParetoOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/convergence": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "Convergence",
+    "operationId": "convergence_api_v1_runs__run_id__convergence_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "$ref": "#/components/schemas/ConvergencePointOut"
+         },
+         "title": "Response Convergence Api V1 Runs  Run Id  Convergence Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/runs/{run_id}/solutions/{solution_id}/violations": {
+   "get": {
+    "tags": [
+     "results"
+    ],
+    "summary": "Violations",
+    "description": "Stored violations (always empty for persisted solutions) plus a fresh re-validation.",
+    "operationId": "violations_api_v1_runs__run_id__solutions__solution_id__violations_get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     },
+     {
+      "name": "solution_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Solution Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "$ref": "#/components/schemas/ViolationOut"
+         },
+         "title": "Response Violations Api V1 Runs  Run Id  Solutions  Solution Id  Violations Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/safety/constraints": {
+   "get": {
+    "tags": [
+     "safety"
+    ],
+    "summary": "Constraint Catalogue",
+    "operationId": "constraint_catalogue_api_v1_safety_constraints_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "additionalProperties": {
+          "type": "string"
+         },
+         "type": "object",
+         "title": "Response Constraint Catalogue Api V1 Safety Constraints Get"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/safety/assess": {
+   "post": {
+    "tags": [
+     "safety"
+    ],
+    "summary": "Assess",
+    "operationId": "assess_api_v1_safety_assess_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/SafetyAssessIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SafetyAssessOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/simulations": {
+   "post": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "Create Simulation",
+    "operationId": "create_simulation_api_v1_simulations_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/SimulationIn"
+       }
+      }
+     }
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SimulationOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "get": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "List Simulations",
+    "operationId": "list_simulations_api_v1_simulations_get",
+    "parameters": [
+     {
+      "name": "solution_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Solution Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "array",
+         "items": {
+          "$ref": "#/components/schemas/SimulationOut"
+         },
+         "title": "Response List Simulations Api V1 Simulations Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/simulations/{sid}": {
+   "get": {
+    "tags": [
+     "simulation"
+    ],
+    "summary": "Get Simulation",
+    "operationId": "get_simulation_api_v1_simulations__sid__get",
+    "parameters": [
+     {
+      "name": "sid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Sid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SimulationOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/benchmarks": {
+   "get": {
+    "tags": [
+     "benchmarks"
+    ],
+    "summary": "List Benchmarks",
+    "operationId": "list_benchmarks_api_v1_benchmarks_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/BenchmarkOut"
+         },
+         "type": "array",
+         "title": "Response List Benchmarks Api V1 Benchmarks Get"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "tags": [
+     "benchmarks"
+    ],
+    "summary": "Create Benchmark",
+    "operationId": "create_benchmark_api_v1_benchmarks_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/BenchmarkIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BenchmarkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/benchmarks/{bid}": {
+   "get": {
+    "tags": [
+     "benchmarks"
+    ],
+    "summary": "Get Benchmark",
+    "operationId": "get_benchmark_api_v1_benchmarks__bid__get",
+    "parameters": [
+     {
+      "name": "bid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Bid"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BenchmarkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/benchmarks/{bid}/cancel": {
+   "post": {
+    "tags": [
+     "benchmarks"
+    ],
+    "summary": "Cancel Benchmark",
+    "operationId": "cancel_benchmark_api_v1_benchmarks__bid__cancel_post",
+    "parameters": [
+     {
+      "name": "bid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Bid"
+      }
+     }
+    ],
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/BenchmarkOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/compare": {
+   "get": {
+    "tags": [
+     "compare"
+    ],
+    "summary": "Compare",
+    "operationId": "compare_api_v1_compare_get",
+    "parameters": [
+     {
+      "name": "run_ids",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "description": "comma-separated run ids (first = baseline)",
+       "title": "Run Ids"
+      },
+      "description": "comma-separated run ids (first = baseline)"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/CompareOut"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/export/runs/{run_id}": {
+   "get": {
+    "tags": [
+     "export"
+    ],
+    "summary": "Export Run",
+    "operationId": "export_run_api_v1_export_runs__run_id__get",
+    "parameters": [
+     {
+      "name": "run_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Run Id"
+      }
+     },
+     {
+      "name": "format",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "enum": [
+        "json",
+        "csv"
+       ],
+       "type": "string",
+       "default": "csv",
+       "title": "Format"
+      }
+     },
+     {
+      "name": "solution_id",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Solution Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/export/benchmarks/{bid}": {
+   "get": {
+    "tags": [
+     "export"
+    ],
+    "summary": "Export Benchmark",
+    "operationId": "export_benchmark_api_v1_export_benchmarks__bid__get",
+    "parameters": [
+     {
+      "name": "bid",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Bid"
+      }
+     },
+     {
+      "name": "format",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "enum": [
+        "json",
+        "csv"
+       ],
+       "type": "string",
+       "default": "csv",
+       "title": "Format"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/dashboard/summary": {
+   "get": {
+    "tags": [
+     "dashboard"
+    ],
+    "summary": "Summary",
+    "operationId": "summary_api_v1_dashboard_summary_get",
+    "parameters": [
+     {
+      "name": "mode",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Mode"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": true,
+         "title": "Response Summary Api V1 Dashboard Summary Get"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "AlgorithmOut": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "label": {
+      "type": "string",
+      "title": "Label"
+     },
+     "kind": {
+      "type": "string",
+      "title": "Kind"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description"
+     }
+    },
+    "type": "object",
+    "required": [
+     "name",
+     "label",
+     "kind",
+     "description"
+    ],
+    "title": "AlgorithmOut"
+   },
+   "BenchmarkIn": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "maxLength": 200,
+      "title": "Name",
+      "default": "Benchmark"
+     },
+     "dataset_ids": {
+      "items": {
+       "type": "integer"
+      },
+      "type": "array",
+      "maxItems": 10,
+      "minItems": 1,
+      "title": "Dataset Ids"
+     },
+     "algorithms": {
+      "items": {
+       "type": "string",
+       "enum": [
+        "fcfs",
+        "hho",
+        "ga",
+        "dhho"
+       ]
+      },
+      "type": "array",
+      "minItems": 1,
+      "title": "Algorithms",
+      "default": [
+       "fcfs",
+       "hho",
+       "ga",
+       "dhho"
+      ]
+     },
+     "repetitions": {
+      "type": "integer",
+      "maximum": 50.0,
+      "minimum": 1.0,
+      "title": "Repetitions",
+      "default": 5
+     },
+     "max_evals": {
+      "type": "integer",
+      "maximum": 100000.0,
+      "minimum": 10.0,
+      "title": "Max Evals",
+      "default": 2000
+     },
+     "base_seed": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Base Seed",
+      "default": 1000
+     }
+    },
+    "type": "object",
+    "required": [
+     "dataset_ids"
+    ],
+    "title": "BenchmarkIn"
+   },
+   "BenchmarkOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "dataset_ids": {
+      "items": {
+       "type": "integer"
+      },
+      "type": "array",
+      "title": "Dataset Ids"
+     },
+     "algorithms": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Algorithms"
+     },
+     "repetitions": {
+      "type": "integer",
+      "title": "Repetitions"
+     },
+     "max_evals": {
+      "type": "integer",
+      "title": "Max Evals"
+     },
+     "base_seed": {
+      "type": "integer",
+      "title": "Base Seed"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "progress": {
+      "type": "number",
+      "title": "Progress"
+     },
+     "summary": {
+      "anyOf": [
+       {
+        "items": {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Summary"
+     },
+     "stats": {
+      "anyOf": [
+       {
+        "items": {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Stats"
+     },
+     "results": {
+      "anyOf": [
+       {
+        "items": {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Results"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     },
+     "finished_at": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Finished At"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "dataset_ids",
+     "algorithms",
+     "repetitions",
+     "max_evals",
+     "base_seed",
+     "status",
+     "progress",
+     "summary",
+     "stats",
+     "error",
+     "created_at",
+     "finished_at"
+    ],
+    "title": "BenchmarkOut"
+   },
+   "Body_import_dataset_api_v1_datasets_import_post": {
+    "properties": {
+     "file": {
+      "type": "string",
+      "format": "binary",
+      "contentMediaType": "application/octet-stream",
+      "title": "File"
+     }
+    },
+    "type": "object",
+    "required": [
+     "file"
+    ],
+    "title": "Body_import_dataset_api_v1_datasets_import_post"
+   },
+   "CompareOut": {
+    "properties": {
+     "runs": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "type": "array",
+      "title": "Runs"
+     },
+     "vehicles": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "type": "array",
+      "title": "Vehicles"
+     }
+    },
+    "type": "object",
+    "required": [
+     "runs",
+     "vehicles"
+    ],
+    "title": "CompareOut"
+   },
+   "ConvergencePointOut": {
+    "properties": {
+     "iteration": {
+      "type": "integer",
+      "title": "Iteration"
+     },
+     "evals": {
+      "type": "integer",
+      "title": "Evals"
+     },
+     "best": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "type": "object",
+      "title": "Best"
+     },
+     "best_scalar": {
+      "type": "number",
+      "title": "Best Scalar"
+     },
+     "mean_scalar": {
+      "type": "number",
+      "title": "Mean Scalar"
+     },
+     "archive_size": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Archive Size"
+     },
+     "hypervolume": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Hypervolume"
+     },
+     "elapsed_s": {
+      "type": "number",
+      "title": "Elapsed S"
+     }
+    },
+    "type": "object",
+    "required": [
+     "iteration",
+     "evals",
+     "best",
+     "best_scalar",
+     "mean_scalar",
+     "archive_size",
+     "hypervolume",
+     "elapsed_s"
+    ],
+    "title": "ConvergencePointOut"
+   },
+   "DatasetIn": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Name"
+     },
+     "network_id": {
+      "type": "integer",
+      "title": "Network Id"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description",
+      "default": ""
+     },
+     "horizon_s": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Horizon S",
+      "default": 14400
+     },
+     "rules": {
+      "$ref": "#/components/schemas/RulesIO",
+      "default": {
+       "headway_buffer_ratio": 0.5,
+       "crowding_weight": 0.01,
+       "default_platform_separation_s": 60.0,
+       "intergreen_s": 5.0,
+       "max_buffer_s": 300.0,
+       "punctuality_threshold_s": 180.0
+      }
+     },
+     "time_of_day_factors": {
+      "items": {
+       "prefixItems": [
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        },
+        {
+         "type": "number"
+        }
+       ],
+       "type": "array",
+       "maxItems": 3,
+       "minItems": 3
+      },
+      "type": "array",
+      "title": "Time Of Day Factors",
+      "default": []
+     },
+     "vehicle_types": {
+      "items": {
+       "$ref": "#/components/schemas/VehicleTypeIO"
+      },
+      "type": "array",
+      "minItems": 1,
+      "title": "Vehicle Types"
+     },
+     "vehicles": {
+      "items": {
+       "$ref": "#/components/schemas/VehicleIO"
+      },
+      "type": "array",
+      "minItems": 1,
+      "title": "Vehicles"
+     }
+    },
+    "type": "object",
+    "required": [
+     "name",
+     "network_id",
+     "vehicle_types",
+     "vehicles"
+    ],
+    "title": "DatasetIn"
+   },
+   "DatasetOut": {
+    "properties": {
+     "id": {
+      "type": "integer",
+      "title": "Id"
+     },
+     "network_id": {
+      "type": "integer",
+      "title": "Network Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "source": {
+      "type": "string",
+      "title": "Source"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description"
+     },
+     "synthetic": {
+      "type": "boolean",
+      "title": "Synthetic"
+     },
+     "horizon_s": {
+      "type": "number",
+      "title": "Horizon S"
+     },
+     "n_vehicles": {
+      "type": "integer",
+      "title": "N Vehicles"
+     },
+     "n_runs": {
+      "type": "integer",
+      "title": "N Runs",
+      "default": 0
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     },
+     "rules": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Rules"
+     },
+     "generator_params": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Generator Params"
+     },
+     "vehicle_types": {
+      "anyOf": [
+       {
+        "items": {
+         "$ref": "#/components/schemas/VehicleTypeIO"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Vehicle Types"
+     },
+     "vehicles": {
+      "anyOf": [
+       {
+        "items": {
+         "$ref": "#/components/schemas/VehicleIO"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Vehicles"
+     },
+     "time_of_day_factors": {
+      "anyOf": [
+       {
+        "items": {
+         "prefixItems": [
+          {
+           "type": "number"
+          },
+          {
+           "type": "number"
+          },
+          {
+           "type": "number"
+          }
+         ],
+         "type": "array",
+         "maxItems": 3,
+         "minItems": 3
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Time Of Day Factors"
+     },
+     "warnings": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Warnings",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "network_id",
+     "name",
+     "mode",
+     "source",
+     "description",
+     "synthetic",
+     "horizon_s",
+     "n_vehicles",
+     "created_at",
+     "rules"
+    ],
+    "title": "DatasetOut"
+   },
+   "DatasetSummary": {
+    "properties": {
+     "id": {
+      "type": "integer",
+      "title": "Id"
+     },
+     "network_id": {
+      "type": "integer",
+      "title": "Network Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "source": {
+      "type": "string",
+      "title": "Source"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description"
+     },
+     "synthetic": {
+      "type": "boolean",
+      "title": "Synthetic"
+     },
+     "horizon_s": {
+      "type": "number",
+      "title": "Horizon S"
+     },
+     "n_vehicles": {
+      "type": "integer",
+      "title": "N Vehicles"
+     },
+     "n_runs": {
+      "type": "integer",
+      "title": "N Runs",
+      "default": 0
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "network_id",
+     "name",
+     "mode",
+     "source",
+     "description",
+     "synthetic",
+     "horizon_s",
+     "n_vehicles",
+     "created_at"
+    ],
+    "title": "DatasetSummary"
+   },
+   "GenerateDatasetIn": {
+    "properties": {
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "size": {
+      "type": "string",
+      "enum": [
+       "tiny",
+       "small",
+       "medium",
+       "large"
+      ],
+      "title": "Size",
+      "default": "small"
+     },
+     "n_vehicles": {
+      "anyOf": [
+       {
+        "type": "integer",
+        "maximum": 500.0,
+        "minimum": 2.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "N Vehicles"
+     },
+     "perturbation": {
+      "type": "string",
+      "enum": [
+       "none",
+       "low",
+       "medium",
+       "high"
+      ],
+      "title": "Perturbation",
+      "default": "medium"
+     },
+     "seed": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Seed",
+      "default": 42
+     },
+     "name": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Name"
+     }
+    },
+    "type": "object",
+    "required": [
+     "mode"
+    ],
+    "title": "GenerateDatasetIn"
+   },
+   "GraphEdge": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "source": {
+      "type": "string",
+      "title": "Source"
+     },
+     "target": {
+      "type": "string",
+      "title": "Target"
+     },
+     "single_track": {
+      "type": "boolean",
+      "title": "Single Track"
+     },
+     "length_m": {
+      "type": "number",
+      "title": "Length M"
+     },
+     "capacity": {
+      "type": "integer",
+      "title": "Capacity"
+     },
+     "headway_s": {
+      "type": "number",
+      "title": "Headway S"
+     },
+     "safety_risk": {
+      "type": "number",
+      "title": "Safety Risk"
+     },
+     "security_risk": {
+      "type": "number",
+      "title": "Security Risk"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "source",
+     "target",
+     "single_track",
+     "length_m",
+     "capacity",
+     "headway_s",
+     "safety_risk",
+     "security_risk"
+    ],
+    "title": "GraphEdge"
+   },
+   "GraphNode": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "label": {
+      "type": "string",
+      "title": "Label"
+     },
+     "kind": {
+      "type": "string",
+      "title": "Kind"
+     },
+     "x": {
+      "type": "number",
+      "title": "X"
+     },
+     "y": {
+      "type": "number",
+      "title": "Y"
+     },
+     "security_risk": {
+      "type": "number",
+      "title": "Security Risk"
+     },
+     "resources": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Resources"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "label",
+     "kind",
+     "x",
+     "y",
+     "security_risk",
+     "resources"
+    ],
+    "title": "GraphNode"
+   },
+   "GraphOut": {
+    "properties": {
+     "network_id": {
+      "type": "integer",
+      "title": "Network Id"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "nodes": {
+      "items": {
+       "$ref": "#/components/schemas/GraphNode"
+      },
+      "type": "array",
+      "title": "Nodes"
+     },
+     "edges": {
+      "items": {
+       "$ref": "#/components/schemas/GraphEdge"
+      },
+      "type": "array",
+      "title": "Edges"
+     }
+    },
+    "type": "object",
+    "required": [
+     "network_id",
+     "mode",
+     "nodes",
+     "edges"
+    ],
+    "title": "GraphOut"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "LinkIO": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "maxLength": 40,
+      "minLength": 1,
+      "title": "Code"
+     },
+     "from_node": {
+      "type": "string",
+      "title": "From Node"
+     },
+     "to_node": {
+      "type": "string",
+      "title": "To Node"
+     },
+     "length_m": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Length M"
+     },
+     "single_track": {
+      "type": "boolean",
+      "title": "Single Track",
+      "default": false
+     },
+     "capacity": {
+      "type": "integer",
+      "maximum": 50.0,
+      "minimum": 1.0,
+      "title": "Capacity",
+      "default": 4
+     },
+     "headway_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Headway S",
+      "default": 120.0
+     },
+     "clearance_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Clearance S",
+      "default": 60.0
+     },
+     "safety_risk": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Safety Risk",
+      "default": 0.2
+     },
+     "security_risk": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Security Risk",
+      "default": 0.0
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "from_node",
+     "to_node",
+     "length_m"
+    ],
+    "title": "LinkIO"
+   },
+   "Mode": {
+    "type": "string",
+    "enum": [
+     "railway",
+     "urban"
+    ],
+    "title": "Mode"
+   },
+   "NetworkIn": {
+    "properties": {
+     "name": {
+      "type": "string",
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Name"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description",
+      "default": ""
+     },
+     "nodes": {
+      "items": {
+       "$ref": "#/components/schemas/NodeIO"
+      },
+      "type": "array",
+      "minItems": 2,
+      "title": "Nodes"
+     },
+     "links": {
+      "items": {
+       "$ref": "#/components/schemas/LinkIO"
+      },
+      "type": "array",
+      "minItems": 1,
+      "title": "Links"
+     },
+     "resources": {
+      "items": {
+       "$ref": "#/components/schemas/ResourceIO"
+      },
+      "type": "array",
+      "title": "Resources",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "name",
+     "mode",
+     "nodes",
+     "links"
+    ],
+    "title": "NetworkIn"
+   },
+   "NetworkOut": {
+    "properties": {
+     "id": {
+      "type": "integer",
+      "title": "Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description"
+     },
+     "n_nodes": {
+      "type": "integer",
+      "title": "N Nodes"
+     },
+     "n_links": {
+      "type": "integer",
+      "title": "N Links"
+     },
+     "n_datasets": {
+      "type": "integer",
+      "title": "N Datasets"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     },
+     "nodes": {
+      "items": {
+       "$ref": "#/components/schemas/NodeIO"
+      },
+      "type": "array",
+      "title": "Nodes"
+     },
+     "links": {
+      "items": {
+       "$ref": "#/components/schemas/LinkIO"
+      },
+      "type": "array",
+      "title": "Links"
+     },
+     "resources": {
+      "items": {
+       "$ref": "#/components/schemas/ResourceIO"
+      },
+      "type": "array",
+      "title": "Resources"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "mode",
+     "description",
+     "n_nodes",
+     "n_links",
+     "n_datasets",
+     "created_at",
+     "nodes",
+     "links",
+     "resources"
+    ],
+    "title": "NetworkOut"
+   },
+   "NetworkSummary": {
+    "properties": {
+     "id": {
+      "type": "integer",
+      "title": "Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "mode": {
+      "$ref": "#/components/schemas/Mode"
+     },
+     "description": {
+      "type": "string",
+      "title": "Description"
+     },
+     "n_nodes": {
+      "type": "integer",
+      "title": "N Nodes"
+     },
+     "n_links": {
+      "type": "integer",
+      "title": "N Links"
+     },
+     "n_datasets": {
+      "type": "integer",
+      "title": "N Datasets"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "mode",
+     "description",
+     "n_nodes",
+     "n_links",
+     "n_datasets",
+     "created_at"
+    ],
+    "title": "NetworkSummary"
+   },
+   "NodeIO": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "maxLength": 40,
+      "minLength": 1,
+      "title": "Code"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name",
+      "default": ""
+     },
+     "kind": {
+      "$ref": "#/components/schemas/NodeKind"
+     },
+     "x": {
+      "type": "number",
+      "title": "X",
+      "default": 0.0
+     },
+     "y": {
+      "type": "number",
+      "title": "Y",
+      "default": 0.0
+     },
+     "security_risk": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Security Risk",
+      "default": 0.0
+     },
+     "crowd_threshold": {
+      "anyOf": [
+       {
+        "type": "integer",
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Crowd Threshold"
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "kind"
+    ],
+    "title": "NodeIO"
+   },
+   "NodeKind": {
+    "type": "string",
+    "enum": [
+     "station",
+     "junction",
+     "stop",
+     "intersection",
+     "depot"
+    ],
+    "title": "NodeKind"
+   },
+   "ObjectiveConfigIn": {
+    "properties": {
+     "time": {
+      "$ref": "#/components/schemas/ObjectiveTermIn",
+      "default": {
+       "enabled": true,
+       "weight": 1.0
+      }
+     },
+     "safety": {
+      "$ref": "#/components/schemas/ObjectiveTermIn",
+      "default": {
+       "enabled": false,
+       "weight": 1.0
+      }
+     },
+     "security": {
+      "$ref": "#/components/schemas/ObjectiveTermIn",
+      "default": {
+       "enabled": false,
+       "weight": 1.0
+      }
+     },
+     "strategy": {
+      "type": "string",
+      "enum": [
+       "pareto",
+       "weighted",
+       "epsilon"
+      ],
+      "title": "Strategy",
+      "default": "weighted"
+     }
+    },
+    "type": "object",
+    "title": "ObjectiveConfigIn"
+   },
+   "ObjectiveTermIn": {
+    "properties": {
+     "enabled": {
+      "type": "boolean",
+      "title": "Enabled",
+      "default": true
+     },
+     "weight": {
+      "type": "number",
+      "maximum": 100.0,
+      "minimum": 0.0,
+      "title": "Weight",
+      "default": 1.0
+     },
+     "epsilon": {
+      "anyOf": [
+       {
+        "type": "number",
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Epsilon"
+     }
+    },
+    "type": "object",
+    "title": "ObjectiveTermIn"
+   },
+   "Page_DatasetSummary_": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/DatasetSummary"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "total"
+    ],
+    "title": "Page[DatasetSummary]"
+   },
+   "Page_NetworkSummary_": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/NetworkSummary"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "total"
+    ],
+    "title": "Page[NetworkSummary]"
+   },
+   "Page_RunOut_": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/RunOut"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "total": {
+      "type": "integer",
+      "title": "Total"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "total"
+    ],
+    "title": "Page[RunOut]"
+   },
+   "ParetoOut": {
+    "properties": {
+     "run_id": {
+      "type": "string",
+      "title": "Run Id"
+     },
+     "objectives": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Objectives"
+     },
+     "points": {
+      "items": {
+       "$ref": "#/components/schemas/ParetoPoint"
+      },
+      "type": "array",
+      "title": "Points"
+     },
+     "hypervolume": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Hypervolume"
+     },
+     "reference_objectives": {
+      "anyOf": [
+       {
+        "additionalProperties": {
+         "type": "number"
+        },
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Reference Objectives"
+     }
+    },
+    "type": "object",
+    "required": [
+     "run_id",
+     "objectives",
+     "points",
+     "hypervolume",
+     "reference_objectives"
+    ],
+    "title": "ParetoOut"
+   },
+   "ParetoPoint": {
+    "properties": {
+     "solution_id": {
+      "type": "integer",
+      "title": "Solution Id"
+     },
+     "rank": {
+      "type": "integer",
+      "title": "Rank"
+     },
+     "f": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "type": "object",
+      "title": "F"
+     },
+     "knee": {
+      "type": "boolean",
+      "title": "Knee"
+     }
+    },
+    "type": "object",
+    "required": [
+     "solution_id",
+     "rank",
+     "f",
+     "knee"
+    ],
+    "title": "ParetoPoint"
+   },
+   "ResourceIO": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "maxLength": 40,
+      "minLength": 1,
+      "title": "Code"
+     },
+     "kind": {
+      "$ref": "#/components/schemas/ResourceKind"
+     },
+     "node": {
+      "type": "string",
+      "title": "Node"
+     },
+     "capacity": {
+      "type": "integer",
+      "minimum": 1.0,
+      "title": "Capacity",
+      "default": 1
+     },
+     "separation_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Separation S",
+      "default": 60.0
+     },
+     "safety_risk": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Safety Risk",
+      "default": 0.2
+     },
+     "security_risk": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Security Risk",
+      "default": 0.0
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "kind",
+     "node"
+    ],
+    "title": "ResourceIO"
+   },
+   "ResourceKind": {
+    "type": "string",
+    "enum": [
+     "link",
+     "platform",
+     "bay",
+     "conflict_zone",
+     "through_track"
+    ],
+    "title": "ResourceKind"
+   },
+   "RouteStopIO": {
+    "properties": {
+     "node": {
+      "type": "string",
+      "title": "Node"
+     },
+     "planned_arrival_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Planned Arrival S"
+     },
+     "planned_departure_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Planned Departure S"
+     },
+     "min_dwell_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Min Dwell S",
+      "default": 0.0
+     },
+     "commercial": {
+      "type": "boolean",
+      "title": "Commercial",
+      "default": true
+     }
+    },
+    "type": "object",
+    "required": [
+     "node"
+    ],
+    "title": "RouteStopIO"
+   },
+   "RulesIO": {
+    "properties": {
+     "headway_buffer_ratio": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Headway Buffer Ratio",
+      "default": 0.5
+     },
+     "crowding_weight": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Crowding Weight",
+      "default": 0.01
+     },
+     "default_platform_separation_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Default Platform Separation S",
+      "default": 60.0
+     },
+     "intergreen_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Intergreen S",
+      "default": 5.0
+     },
+     "max_buffer_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Max Buffer S",
+      "default": 300.0
+     },
+     "punctuality_threshold_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Punctuality Threshold S",
+      "default": 180.0
+     }
+    },
+    "type": "object",
+    "title": "RulesIO"
+   },
+   "RunCreate": {
+    "properties": {
+     "dataset_id": {
+      "type": "integer",
+      "title": "Dataset Id"
+     },
+     "algorithm": {
+      "type": "string",
+      "enum": [
+       "fcfs",
+       "hho",
+       "dhho",
+       "mohho",
+       "ga"
+      ],
+      "title": "Algorithm"
+     },
+     "params": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Params",
+      "default": {}
+     },
+     "objectives": {
+      "$ref": "#/components/schemas/ObjectiveConfigIn",
+      "default": {
+       "time": {
+        "enabled": true,
+        "weight": 1.0
+       },
+       "safety": {
+        "enabled": false,
+        "weight": 1.0
+       },
+       "security": {
+        "enabled": false,
+        "weight": 1.0
+       },
+       "strategy": "weighted"
+      }
+     },
+     "seed": {
+      "type": "integer",
+      "maximum": 2147483647.0,
+      "minimum": 0.0,
+      "title": "Seed",
+      "default": 42
+     },
+     "infeasible_policy": {
+      "type": "string",
+      "enum": [
+       "repair",
+       "reject"
+      ],
+      "title": "Infeasible Policy",
+      "default": "repair"
+     },
+     "label": {
+      "anyOf": [
+       {
+        "type": "string",
+        "maxLength": 200
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Label"
+     }
+    },
+    "type": "object",
+    "required": [
+     "dataset_id",
+     "algorithm"
+    ],
+    "title": "RunCreate"
+   },
+   "RunOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "dataset_id": {
+      "type": "integer",
+      "title": "Dataset Id"
+     },
+     "dataset_name": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Dataset Name"
+     },
+     "mode": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Mode"
+     },
+     "algorithm": {
+      "type": "string",
+      "title": "Algorithm"
+     },
+     "params": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Params"
+     },
+     "objectives": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Objectives"
+     },
+     "seed": {
+      "type": "integer",
+      "title": "Seed"
+     },
+     "infeasible_policy": {
+      "type": "string",
+      "title": "Infeasible Policy"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "progress": {
+      "type": "number",
+      "title": "Progress"
+     },
+     "label": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Label"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     },
+     "started_at": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Started At"
+     },
+     "finished_at": {
+      "anyOf": [
+       {
+        "type": "string",
+        "format": "date-time"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Finished At"
+     },
+     "runtime_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Runtime S"
+     },
+     "evals": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Evals"
+     },
+     "iterations": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Iterations"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     },
+     "engine_version": {
+      "type": "string",
+      "title": "Engine Version"
+     },
+     "objective_names": {
+      "anyOf": [
+       {
+        "items": {
+         "type": "string"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Objective Names"
+     },
+     "reference_objectives": {
+      "anyOf": [
+       {
+        "additionalProperties": {
+         "type": "number"
+        },
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Reference Objectives"
+     },
+     "hypervolume": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Hypervolume"
+     },
+     "summary": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Summary"
+     },
+     "last_event": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Last Event"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "dataset_id",
+     "algorithm",
+     "params",
+     "objectives",
+     "seed",
+     "infeasible_policy",
+     "status",
+     "progress",
+     "label",
+     "created_at",
+     "started_at",
+     "finished_at",
+     "runtime_s",
+     "evals",
+     "iterations",
+     "error",
+     "engine_version",
+     "objective_names",
+     "reference_objectives",
+     "hypervolume",
+     "summary"
+    ],
+    "title": "RunOut"
+   },
+   "SafetyAssessIn": {
+    "properties": {
+     "dataset_id": {
+      "type": "integer",
+      "title": "Dataset Id"
+     },
+     "solution_id": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Solution Id"
+     },
+     "schedule": {
+      "anyOf": [
+       {
+        "items": {
+         "$ref": "#/components/schemas/ScheduleEntryOut"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Schedule"
+     }
+    },
+    "type": "object",
+    "required": [
+     "dataset_id"
+    ],
+    "title": "SafetyAssessIn"
+   },
+   "SafetyAssessOut": {
+    "properties": {
+     "feasible": {
+      "type": "boolean",
+      "title": "Feasible"
+     },
+     "violations": {
+      "items": {
+       "$ref": "#/components/schemas/ViolationOut"
+      },
+      "type": "array",
+      "title": "Violations"
+     },
+     "constraints_checked": {
+      "type": "integer",
+      "title": "Constraints Checked"
+     },
+     "indicators": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Indicators"
+     },
+     "metric_basis": {
+      "type": "string",
+      "title": "Metric Basis",
+      "default": "model-based"
+     },
+     "disclaimer": {
+      "type": "string",
+      "title": "Disclaimer",
+      "default": "Model-based indicator \u2014 not a certified safety assessment."
+     }
+    },
+    "type": "object",
+    "required": [
+     "feasible",
+     "violations",
+     "constraints_checked",
+     "indicators"
+    ],
+    "title": "SafetyAssessOut"
+   },
+   "ScheduleEntryOut": {
+    "properties": {
+     "vehicle": {
+      "type": "string",
+      "title": "Vehicle"
+     },
+     "vehicle_type": {
+      "type": "string",
+      "title": "Vehicle Type"
+     },
+     "stop_seq": {
+      "type": "integer",
+      "title": "Stop Seq"
+     },
+     "node": {
+      "type": "string",
+      "title": "Node"
+     },
+     "resource": {
+      "type": "string",
+      "title": "Resource"
+     },
+     "link": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Link"
+     },
+     "arrival_s": {
+      "type": "number",
+      "title": "Arrival S"
+     },
+     "departure_s": {
+      "type": "number",
+      "title": "Departure S"
+     },
+     "delay_s": {
+      "type": "number",
+      "title": "Delay S"
+     },
+     "planned_arrival_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Planned Arrival S"
+     },
+     "planned_departure_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Planned Departure S"
+     }
+    },
+    "type": "object",
+    "required": [
+     "vehicle",
+     "vehicle_type",
+     "stop_seq",
+     "node",
+     "resource",
+     "link",
+     "arrival_s",
+     "departure_s",
+     "delay_s"
+    ],
+    "title": "ScheduleEntryOut"
+   },
+   "ScheduleOut": {
+    "properties": {
+     "run_id": {
+      "type": "string",
+      "title": "Run Id"
+     },
+     "solution": {
+      "$ref": "#/components/schemas/SolutionOut"
+     },
+     "mode": {
+      "type": "string",
+      "title": "Mode"
+     },
+     "entries": {
+      "items": {
+       "$ref": "#/components/schemas/ScheduleEntryOut"
+      },
+      "type": "array",
+      "title": "Entries"
+     },
+     "time_distance": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Time Distance"
+     },
+     "headways": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Headways"
+     }
+    },
+    "type": "object",
+    "required": [
+     "run_id",
+     "solution",
+     "mode",
+     "entries"
+    ],
+    "title": "ScheduleOut"
+   },
+   "SimulationIn": {
+    "properties": {
+     "solution_id": {
+      "type": "integer",
+      "title": "Solution Id"
+     },
+     "replications": {
+      "type": "integer",
+      "maximum": 500.0,
+      "minimum": 1.0,
+      "title": "Replications",
+      "default": 30
+     },
+     "seed": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Seed",
+      "default": 42
+     },
+     "dist": {
+      "type": "string",
+      "enum": [
+       "exponential",
+       "lognormal",
+       "none"
+      ],
+      "title": "Dist",
+      "default": "exponential"
+     },
+     "running_mean_s": {
+      "type": "number",
+      "maximum": 3600.0,
+      "minimum": 0.0,
+      "title": "Running Mean S",
+      "default": 10
+     },
+     "dwell_mean_s": {
+      "type": "number",
+      "maximum": 3600.0,
+      "minimum": 0.0,
+      "title": "Dwell Mean S",
+      "default": 10
+     },
+     "p_incident": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "P Incident",
+      "default": 0.02
+     },
+     "incident_mean_s": {
+      "type": "number",
+      "maximum": 7200.0,
+      "minimum": 0.0,
+      "title": "Incident Mean S",
+      "default": 300
+     }
+    },
+    "type": "object",
+    "required": [
+     "solution_id"
+    ],
+    "title": "SimulationIn"
+   },
+   "SimulationOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "solution_id": {
+      "type": "integer",
+      "title": "Solution Id"
+     },
+     "params": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Params"
+     },
+     "seed": {
+      "type": "integer",
+      "title": "Seed"
+     },
+     "replications": {
+      "type": "integer",
+      "title": "Replications"
+     },
+     "status": {
+      "type": "string",
+      "title": "Status"
+     },
+     "metrics": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Metrics"
+     },
+     "per_vehicle": {
+      "anyOf": [
+       {
+        "additionalProperties": {
+         "type": "number"
+        },
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Per Vehicle"
+     },
+     "trace": {
+      "anyOf": [
+       {
+        "items": {
+         "additionalProperties": true,
+         "type": "object"
+        },
+        "type": "array"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Trace"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     },
+     "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "title": "Created At"
+     },
+     "metric_basis": {
+      "type": "string",
+      "title": "Metric Basis",
+      "default": "simulated"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "solution_id",
+     "params",
+     "seed",
+     "replications",
+     "status",
+     "metrics",
+     "per_vehicle",
+     "error",
+     "created_at"
+    ],
+    "title": "SimulationOut"
+   },
+   "SolutionOut": {
+    "properties": {
+     "id": {
+      "type": "integer",
+      "title": "Id"
+     },
+     "rank": {
+      "type": "integer",
+      "title": "Rank"
+     },
+     "is_pareto": {
+      "type": "boolean",
+      "title": "Is Pareto"
+     },
+     "objectives": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "type": "object",
+      "title": "Objectives"
+     },
+     "feasible": {
+      "type": "boolean",
+      "title": "Feasible"
+     },
+     "repaired": {
+      "type": "boolean",
+      "title": "Repaired"
+     },
+     "metrics": {
+      "additionalProperties": true,
+      "type": "object",
+      "title": "Metrics"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "rank",
+     "is_pareto",
+     "objectives",
+     "feasible",
+     "repaired",
+     "metrics"
+    ],
+    "title": "SolutionOut"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   },
+   "ValidationOut": {
+    "properties": {
+     "valid": {
+      "type": "boolean",
+      "title": "Valid"
+     },
+     "errors": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Errors"
+     },
+     "warnings": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Warnings"
+     }
+    },
+    "type": "object",
+    "required": [
+     "valid",
+     "errors",
+     "warnings"
+    ],
+    "title": "ValidationOut"
+   },
+   "VehicleIO": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "title": "Code"
+     },
+     "type": {
+      "type": "string",
+      "title": "Type"
+     },
+     "release_s": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Release S",
+      "default": 0.0
+     },
+     "occupancy": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Occupancy",
+      "default": 0
+     },
+     "route": {
+      "items": {
+       "$ref": "#/components/schemas/RouteStopIO"
+      },
+      "type": "array",
+      "minItems": 2,
+      "title": "Route"
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "type",
+     "route"
+    ],
+    "title": "VehicleIO"
+   },
+   "VehicleTypeIO": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "title": "Code"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name",
+      "default": ""
+     },
+     "speed_mps": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Speed Mps"
+     },
+     "priority_weight": {
+      "type": "number",
+      "minimum": 0.0,
+      "title": "Priority Weight",
+      "default": 1.0
+     },
+     "capacity": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Capacity",
+      "default": 100
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "speed_mps"
+    ],
+    "title": "VehicleTypeIO"
+   },
+   "ViolationOut": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "title": "Code"
+     },
+     "vehicles": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Vehicles"
+     },
+     "resource": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Resource"
+     },
+     "time_s": {
+      "type": "number",
+      "title": "Time S"
+     },
+     "magnitude_s": {
+      "type": "number",
+      "title": "Magnitude S"
+     },
+     "message": {
+      "type": "string",
+      "title": "Message"
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "vehicles",
+     "resource",
+     "time_s",
+     "magnitude_s",
+     "message"
+    ],
+    "title": "ViolationOut"
+   }
+  }
+ }
+}

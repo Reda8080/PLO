@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.6
+sqlalchemy>=2.0
+numpy>=2.1
+scipy>=1.14
+networkx>=3.4
+pandas>=2.2
+simpy>=4.1
+python-multipart>=0.0.17
+pyyaml>=6.0
+matplotlib>=3.9
+pulp>=2.8,<3            # bundles the CBC solver (PuLP 4 does not)

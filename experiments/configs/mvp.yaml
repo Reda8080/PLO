@@ -1,0 +1,10 @@
+title: MVP benchmark — DHHO vs FCFS, standard HHO, GA (equal evaluation budget)
+algorithms: [fcfs, hho, ga, dhho]
+repetitions: 30
+max_evals: 6000
+base_seed: 1000
+datasets:
+  - file: data/samples/railway_small.json
+  - file: data/samples/railway_medium.json
+  - file: data/samples/urban_small.json
+  - file: data/samples/urban_medium.json

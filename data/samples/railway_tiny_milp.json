@@ -1,0 +1,357 @@
+{
+  "format_version": "1.0",
+  "name": "Railway tiny (MILP validation)",
+  "mode": "railway",
+  "description": "Synthetic railway line with single-track section(s); risk scores are synthetic.",
+  "synthetic": true,
+  "horizon_s": 14400.0,
+  "rules": {
+    "headway_buffer_ratio": 0.5,
+    "crowding_weight": 0.01,
+    "default_platform_separation_s": 60.0,
+    "intergreen_s": 5.0,
+    "max_buffer_s": 300.0,
+    "punctuality_threshold_s": 180.0
+  },
+  "time_of_day_factors": [
+    [
+      0.0,
+      1800.0,
+      1.3
+    ],
+    [
+      10800.0,
+      43200.0,
+      1.5
+    ]
+  ],
+  "network": {
+    "nodes": [
+      {
+        "code": "S0",
+        "name": "Alder",
+        "kind": "station",
+        "x": 0.0,
+        "y": 0.0,
+        "security_risk": 0.29,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S1",
+        "name": "Birch",
+        "kind": "station",
+        "x": 7500.0,
+        "y": 0.0,
+        "security_risk": 0.8,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S2",
+        "name": "Cedar",
+        "kind": "station",
+        "x": 15500.0,
+        "y": 0.0,
+        "security_risk": 0.32,
+        "crowd_threshold": 2
+      }
+    ],
+    "links": [
+      {
+        "code": "S0-S1",
+        "from_node": "S0",
+        "to_node": "S1",
+        "length_m": 7500.0,
+        "single_track": true,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.01
+      },
+      {
+        "code": "S1-S2",
+        "from_node": "S1",
+        "to_node": "S2",
+        "length_m": 8000.0,
+        "single_track": true,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.34,
+        "security_risk": 0.09
+      }
+    ],
+    "resources": [
+      {
+        "code": "S0.P1",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.31,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S0.P2",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.21,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S0.P3",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.12,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S1.P1",
+        "kind": "platform",
+        "node": "S1",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.36,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S2.P1",
+        "kind": "platform",
+        "node": "S2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.44,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S2.P2",
+        "kind": "platform",
+        "node": "S2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.26,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S2.P3",
+        "kind": "platform",
+        "node": "S2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      }
+    ]
+  },
+  "vehicle_types": [
+    {
+      "code": "IC",
+      "name": "Intercity",
+      "speed_mps": 44.0,
+      "priority_weight": 3.0,
+      "capacity": 600
+    },
+    {
+      "code": "RE",
+      "name": "Regional",
+      "speed_mps": 30.0,
+      "priority_weight": 2.0,
+      "capacity": 300
+    },
+    {
+      "code": "FR",
+      "name": "Freight",
+      "speed_mps": 22.0,
+      "priority_weight": 1.0,
+      "capacity": 0
+    }
+  ],
+  "vehicles": [
+    {
+      "code": "IC100",
+      "type": "IC",
+      "release_s": 679.0,
+      "occupancy": 453,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 679.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 1032.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE101",
+      "type": "RE",
+      "release_s": 1927.0,
+      "occupancy": 191,
+      "route": [
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1927.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 2194.0,
+          "planned_departure_s": 2239.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 2489.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC102",
+      "type": "IC",
+      "release_s": 4433.0,
+      "occupancy": 331,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 3348.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 3701.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE103",
+      "type": "RE",
+      "release_s": 4665.0,
+      "occupancy": 92,
+      "route": [
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": 4665.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 4932.0,
+          "planned_departure_s": 4977.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 5227.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC104",
+      "type": "IC",
+      "release_s": 5924.0,
+      "occupancy": 453,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 5924.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 6277.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE105",
+      "type": "RE",
+      "release_s": 7880.0,
+      "occupancy": 125,
+      "route": [
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7304.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 7571.0,
+          "planned_departure_s": 7616.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 7866.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    }
+  ],
+  "generator": {
+    "mode": "railway",
+    "size": "tiny",
+    "n_vehicles": 6,
+    "perturbation": "high",
+    "seed": 5,
+    "name": "Railway tiny (MILP validation)"
+  }
+}

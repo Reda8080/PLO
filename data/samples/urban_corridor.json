@@ -1,0 +1,7155 @@
+{
+  "format_version": "1.0",
+  "name": "Urban corridor \u2013 6x6 grid, 6 lines",
+  "mode": "urban",
+  "description": "Synthetic urban bus grid with signalised intersections; risk scores are synthetic.",
+  "synthetic": true,
+  "horizon_s": 7200.0,
+  "rules": {
+    "headway_buffer_ratio": 0.5,
+    "crowding_weight": 0.01,
+    "default_platform_separation_s": 10.0,
+    "intergreen_s": 5.0,
+    "max_buffer_s": 120.0,
+    "punctuality_threshold_s": 120.0
+  },
+  "time_of_day_factors": [
+    [
+      4752.0,
+      21600.0,
+      1.5
+    ]
+  ],
+  "network": {
+    "nodes": [
+      {
+        "code": "I00",
+        "name": "Junction 0-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I01",
+        "name": "Junction 0-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I02",
+        "name": "Junction 0-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I03",
+        "name": "Junction 0-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I04",
+        "name": "Junction 0-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I05",
+        "name": "Junction 0-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 0.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I10",
+        "name": "Junction 1-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I11",
+        "name": "Junction 1-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I12",
+        "name": "Junction 1-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I13",
+        "name": "Junction 1-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I14",
+        "name": "Junction 1-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I15",
+        "name": "Junction 1-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I20",
+        "name": "Junction 2-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I21",
+        "name": "Junction 2-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I22",
+        "name": "Junction 2-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I23",
+        "name": "Junction 2-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I24",
+        "name": "Junction 2-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I25",
+        "name": "Junction 2-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 1000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I30",
+        "name": "Junction 3-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I31",
+        "name": "Junction 3-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I32",
+        "name": "Junction 3-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I33",
+        "name": "Junction 3-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I34",
+        "name": "Junction 3-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I35",
+        "name": "Junction 3-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 1500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I40",
+        "name": "Junction 4-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I41",
+        "name": "Junction 4-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I42",
+        "name": "Junction 4-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I43",
+        "name": "Junction 4-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I44",
+        "name": "Junction 4-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I45",
+        "name": "Junction 4-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 2000.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I50",
+        "name": "Junction 5-0",
+        "kind": "intersection",
+        "x": 0.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I51",
+        "name": "Junction 5-1",
+        "kind": "intersection",
+        "x": 500.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I52",
+        "name": "Junction 5-2",
+        "kind": "intersection",
+        "x": 1000.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I53",
+        "name": "Junction 5-3",
+        "kind": "intersection",
+        "x": 1500.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I54",
+        "name": "Junction 5-4",
+        "kind": "intersection",
+        "x": 2000.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "I55",
+        "name": "Junction 5-5",
+        "kind": "intersection",
+        "x": 2500.0,
+        "y": 2500.0,
+        "security_risk": 0.0,
+        "crowd_threshold": null
+      },
+      {
+        "code": "T0001",
+        "name": "Stop 00/01",
+        "kind": "stop",
+        "x": 250.0,
+        "y": 0.0,
+        "security_risk": 0.02,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0102",
+        "name": "Stop 01/02",
+        "kind": "stop",
+        "x": 750.0,
+        "y": 0.0,
+        "security_risk": 0.23,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0203",
+        "name": "Stop 02/03",
+        "kind": "stop",
+        "x": 1250.0,
+        "y": 0.0,
+        "security_risk": 0.11,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0304",
+        "name": "Stop 03/04",
+        "kind": "stop",
+        "x": 1750.0,
+        "y": 0.0,
+        "security_risk": 0.06,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0405",
+        "name": "Stop 04/05",
+        "kind": "stop",
+        "x": 2250.0,
+        "y": 0.0,
+        "security_risk": 0.1,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2021",
+        "name": "Stop 20/21",
+        "kind": "stop",
+        "x": 250.0,
+        "y": 1000.0,
+        "security_risk": 0.06,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2122",
+        "name": "Stop 21/22",
+        "kind": "stop",
+        "x": 750.0,
+        "y": 1000.0,
+        "security_risk": 0.14,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2223",
+        "name": "Stop 22/23",
+        "kind": "stop",
+        "x": 1250.0,
+        "y": 1000.0,
+        "security_risk": 0.63,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2324",
+        "name": "Stop 23/24",
+        "kind": "stop",
+        "x": 1750.0,
+        "y": 1000.0,
+        "security_risk": 0.19,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2425",
+        "name": "Stop 24/25",
+        "kind": "stop",
+        "x": 2250.0,
+        "y": 1000.0,
+        "security_risk": 0.02,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4041",
+        "name": "Stop 40/41",
+        "kind": "stop",
+        "x": 250.0,
+        "y": 2000.0,
+        "security_risk": 0.24,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4142",
+        "name": "Stop 41/42",
+        "kind": "stop",
+        "x": 750.0,
+        "y": 2000.0,
+        "security_risk": 0.29,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4243",
+        "name": "Stop 42/43",
+        "kind": "stop",
+        "x": 1250.0,
+        "y": 2000.0,
+        "security_risk": 0.17,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4344",
+        "name": "Stop 43/44",
+        "kind": "stop",
+        "x": 1750.0,
+        "y": 2000.0,
+        "security_risk": 0.04,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4445",
+        "name": "Stop 44/45",
+        "kind": "stop",
+        "x": 2250.0,
+        "y": 2000.0,
+        "security_risk": 0.2,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0111",
+        "name": "Stop 01/11",
+        "kind": "stop",
+        "x": 500.0,
+        "y": 250.0,
+        "security_risk": 0.26,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T1121",
+        "name": "Stop 11/21",
+        "kind": "stop",
+        "x": 500.0,
+        "y": 750.0,
+        "security_risk": 0.2,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2131",
+        "name": "Stop 21/31",
+        "kind": "stop",
+        "x": 500.0,
+        "y": 1250.0,
+        "security_risk": 0.05,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T3141",
+        "name": "Stop 31/41",
+        "kind": "stop",
+        "x": 500.0,
+        "y": 1750.0,
+        "security_risk": 0.51,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4151",
+        "name": "Stop 41/51",
+        "kind": "stop",
+        "x": 500.0,
+        "y": 2250.0,
+        "security_risk": 0.03,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0313",
+        "name": "Stop 03/13",
+        "kind": "stop",
+        "x": 1500.0,
+        "y": 250.0,
+        "security_risk": 0.03,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T1323",
+        "name": "Stop 13/23",
+        "kind": "stop",
+        "x": 1500.0,
+        "y": 750.0,
+        "security_risk": 0.72,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2333",
+        "name": "Stop 23/33",
+        "kind": "stop",
+        "x": 1500.0,
+        "y": 1250.0,
+        "security_risk": 0.08,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T3343",
+        "name": "Stop 33/43",
+        "kind": "stop",
+        "x": 1500.0,
+        "y": 1750.0,
+        "security_risk": 0.24,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4353",
+        "name": "Stop 43/53",
+        "kind": "stop",
+        "x": 1500.0,
+        "y": 2250.0,
+        "security_risk": 0.7,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T0515",
+        "name": "Stop 05/15",
+        "kind": "stop",
+        "x": 2500.0,
+        "y": 250.0,
+        "security_risk": 0.06,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T1525",
+        "name": "Stop 15/25",
+        "kind": "stop",
+        "x": 2500.0,
+        "y": 750.0,
+        "security_risk": 0.62,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T2535",
+        "name": "Stop 25/35",
+        "kind": "stop",
+        "x": 2500.0,
+        "y": 1250.0,
+        "security_risk": 0.06,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T3545",
+        "name": "Stop 35/45",
+        "kind": "stop",
+        "x": 2500.0,
+        "y": 1750.0,
+        "security_risk": 0.07,
+        "crowd_threshold": 1
+      },
+      {
+        "code": "T4555",
+        "name": "Stop 45/55",
+        "kind": "stop",
+        "x": 2500.0,
+        "y": 2250.0,
+        "security_risk": 0.25,
+        "crowd_threshold": 1
+      }
+    ],
+    "links": [
+      {
+        "code": "I00-T0001",
+        "from_node": "I00",
+        "to_node": "T0001",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.33,
+        "security_risk": 0.26
+      },
+      {
+        "code": "I01-T0001",
+        "from_node": "I01",
+        "to_node": "T0001",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.25
+      },
+      {
+        "code": "I01-T0102",
+        "from_node": "I01",
+        "to_node": "T0102",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.64,
+        "security_risk": 0.11
+      },
+      {
+        "code": "I02-T0102",
+        "from_node": "I02",
+        "to_node": "T0102",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.5,
+        "security_risk": 0.02
+      },
+      {
+        "code": "I02-T0203",
+        "from_node": "I02",
+        "to_node": "T0203",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.69,
+        "security_risk": 0.18
+      },
+      {
+        "code": "I03-T0203",
+        "from_node": "I03",
+        "to_node": "T0203",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.5,
+        "security_risk": 0.19
+      },
+      {
+        "code": "I03-T0304",
+        "from_node": "I03",
+        "to_node": "T0304",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.4,
+        "security_risk": 0.03
+      },
+      {
+        "code": "I04-T0304",
+        "from_node": "I04",
+        "to_node": "T0304",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.68,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I04-T0405",
+        "from_node": "I04",
+        "to_node": "T0405",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.27,
+        "security_risk": 0.25
+      },
+      {
+        "code": "I05-T0405",
+        "from_node": "I05",
+        "to_node": "T0405",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.67,
+        "security_risk": 0.27
+      },
+      {
+        "code": "I20-T2021",
+        "from_node": "I20",
+        "to_node": "T2021",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.29,
+        "security_risk": 0.27
+      },
+      {
+        "code": "I21-T2021",
+        "from_node": "I21",
+        "to_node": "T2021",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.52,
+        "security_risk": 0.17
+      },
+      {
+        "code": "I21-T2122",
+        "from_node": "I21",
+        "to_node": "T2122",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.16
+      },
+      {
+        "code": "I22-T2122",
+        "from_node": "I22",
+        "to_node": "T2122",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.36,
+        "security_risk": 0.23
+      },
+      {
+        "code": "I22-T2223",
+        "from_node": "I22",
+        "to_node": "T2223",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.53,
+        "security_risk": 0.13
+      },
+      {
+        "code": "I23-T2223",
+        "from_node": "I23",
+        "to_node": "T2223",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.46,
+        "security_risk": 0.26
+      },
+      {
+        "code": "I23-T2324",
+        "from_node": "I23",
+        "to_node": "T2324",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.46,
+        "security_risk": 0.23
+      },
+      {
+        "code": "I24-T2324",
+        "from_node": "I24",
+        "to_node": "T2324",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.65,
+        "security_risk": 0.05
+      },
+      {
+        "code": "I24-T2425",
+        "from_node": "I24",
+        "to_node": "T2425",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.27,
+        "security_risk": 0.13
+      },
+      {
+        "code": "I25-T2425",
+        "from_node": "I25",
+        "to_node": "T2425",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.61,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I40-T4041",
+        "from_node": "I40",
+        "to_node": "T4041",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.31,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I41-T4041",
+        "from_node": "I41",
+        "to_node": "T4041",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.38,
+        "security_risk": 0.05
+      },
+      {
+        "code": "I41-T4142",
+        "from_node": "I41",
+        "to_node": "T4142",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.34,
+        "security_risk": 0.29
+      },
+      {
+        "code": "I42-T4142",
+        "from_node": "I42",
+        "to_node": "T4142",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.29
+      },
+      {
+        "code": "I42-T4243",
+        "from_node": "I42",
+        "to_node": "T4243",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.49,
+        "security_risk": 0.13
+      },
+      {
+        "code": "I43-T4243",
+        "from_node": "I43",
+        "to_node": "T4243",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.64,
+        "security_risk": 0.12
+      },
+      {
+        "code": "I43-T4344",
+        "from_node": "I43",
+        "to_node": "T4344",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.68,
+        "security_risk": 0.08
+      },
+      {
+        "code": "I44-T4344",
+        "from_node": "I44",
+        "to_node": "T4344",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.2
+      },
+      {
+        "code": "I44-T4445",
+        "from_node": "I44",
+        "to_node": "T4445",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.4,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I45-T4445",
+        "from_node": "I45",
+        "to_node": "T4445",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.23,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I01-T0111",
+        "from_node": "I01",
+        "to_node": "T0111",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.5,
+        "security_risk": 0.2
+      },
+      {
+        "code": "I11-T0111",
+        "from_node": "I11",
+        "to_node": "T0111",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.35,
+        "security_risk": 0.29
+      },
+      {
+        "code": "I11-T1121",
+        "from_node": "I11",
+        "to_node": "T1121",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.23,
+        "security_risk": 0.12
+      },
+      {
+        "code": "I21-T1121",
+        "from_node": "I21",
+        "to_node": "T1121",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.24
+      },
+      {
+        "code": "I21-T2131",
+        "from_node": "I21",
+        "to_node": "T2131",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.64,
+        "security_risk": 0.16
+      },
+      {
+        "code": "I31-T2131",
+        "from_node": "I31",
+        "to_node": "T2131",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.66,
+        "security_risk": 0.01
+      },
+      {
+        "code": "I31-T3141",
+        "from_node": "I31",
+        "to_node": "T3141",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.48,
+        "security_risk": 0.01
+      },
+      {
+        "code": "I41-T3141",
+        "from_node": "I41",
+        "to_node": "T3141",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.5,
+        "security_risk": 0.05
+      },
+      {
+        "code": "I41-T4151",
+        "from_node": "I41",
+        "to_node": "T4151",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.61,
+        "security_risk": 0.2
+      },
+      {
+        "code": "I51-T4151",
+        "from_node": "I51",
+        "to_node": "T4151",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.51,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I03-T0313",
+        "from_node": "I03",
+        "to_node": "T0313",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.63,
+        "security_risk": 0.02
+      },
+      {
+        "code": "I13-T0313",
+        "from_node": "I13",
+        "to_node": "T0313",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.37,
+        "security_risk": 0.1
+      },
+      {
+        "code": "I13-T1323",
+        "from_node": "I13",
+        "to_node": "T1323",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.63,
+        "security_risk": 0.24
+      },
+      {
+        "code": "I23-T1323",
+        "from_node": "I23",
+        "to_node": "T1323",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.26,
+        "security_risk": 0.23
+      },
+      {
+        "code": "I23-T2333",
+        "from_node": "I23",
+        "to_node": "T2333",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.5,
+        "security_risk": 0.03
+      },
+      {
+        "code": "I33-T2333",
+        "from_node": "I33",
+        "to_node": "T2333",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.53,
+        "security_risk": 0.19
+      },
+      {
+        "code": "I33-T3343",
+        "from_node": "I33",
+        "to_node": "T3343",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.65,
+        "security_risk": 0.05
+      },
+      {
+        "code": "I43-T3343",
+        "from_node": "I43",
+        "to_node": "T3343",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.21,
+        "security_risk": 0.2
+      },
+      {
+        "code": "I43-T4353",
+        "from_node": "I43",
+        "to_node": "T4353",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.33,
+        "security_risk": 0.14
+      },
+      {
+        "code": "I53-T4353",
+        "from_node": "I53",
+        "to_node": "T4353",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.53,
+        "security_risk": 0.03
+      },
+      {
+        "code": "I05-T0515",
+        "from_node": "I05",
+        "to_node": "T0515",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.39,
+        "security_risk": 0.11
+      },
+      {
+        "code": "I15-T0515",
+        "from_node": "I15",
+        "to_node": "T0515",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.47,
+        "security_risk": 0.06
+      },
+      {
+        "code": "I15-T1525",
+        "from_node": "I15",
+        "to_node": "T1525",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.17
+      },
+      {
+        "code": "I25-T1525",
+        "from_node": "I25",
+        "to_node": "T1525",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.35,
+        "security_risk": 0.02
+      },
+      {
+        "code": "I25-T2535",
+        "from_node": "I25",
+        "to_node": "T2535",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.65,
+        "security_risk": 0.08
+      },
+      {
+        "code": "I35-T2535",
+        "from_node": "I35",
+        "to_node": "T2535",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.35,
+        "security_risk": 0.25
+      },
+      {
+        "code": "I35-T3545",
+        "from_node": "I35",
+        "to_node": "T3545",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.39,
+        "security_risk": 0.21
+      },
+      {
+        "code": "I45-T3545",
+        "from_node": "I45",
+        "to_node": "T3545",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.25,
+        "security_risk": 0.22
+      },
+      {
+        "code": "I45-T4555",
+        "from_node": "I45",
+        "to_node": "T4555",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.23,
+        "security_risk": 0.16
+      },
+      {
+        "code": "I55-T4555",
+        "from_node": "I55",
+        "to_node": "T4555",
+        "length_m": 250.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 30.0,
+        "clearance_s": 0.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.06
+      }
+    ],
+    "resources": [
+      {
+        "code": "I00.CZ",
+        "kind": "conflict_zone",
+        "node": "I00",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.68,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I01.CZ",
+        "kind": "conflict_zone",
+        "node": "I01",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.84,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I02.CZ",
+        "kind": "conflict_zone",
+        "node": "I02",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.77,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I03.CZ",
+        "kind": "conflict_zone",
+        "node": "I03",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.44,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I04.CZ",
+        "kind": "conflict_zone",
+        "node": "I04",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.48,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I05.CZ",
+        "kind": "conflict_zone",
+        "node": "I05",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.82,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I10.CZ",
+        "kind": "conflict_zone",
+        "node": "I10",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I11.CZ",
+        "kind": "conflict_zone",
+        "node": "I11",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.79,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I12.CZ",
+        "kind": "conflict_zone",
+        "node": "I12",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.78,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I13.CZ",
+        "kind": "conflict_zone",
+        "node": "I13",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I14.CZ",
+        "kind": "conflict_zone",
+        "node": "I14",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.48,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I15.CZ",
+        "kind": "conflict_zone",
+        "node": "I15",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.47,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I20.CZ",
+        "kind": "conflict_zone",
+        "node": "I20",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I21.CZ",
+        "kind": "conflict_zone",
+        "node": "I21",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.57,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I22.CZ",
+        "kind": "conflict_zone",
+        "node": "I22",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I23.CZ",
+        "kind": "conflict_zone",
+        "node": "I23",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.63,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I24.CZ",
+        "kind": "conflict_zone",
+        "node": "I24",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.9,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I25.CZ",
+        "kind": "conflict_zone",
+        "node": "I25",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.78,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I30.CZ",
+        "kind": "conflict_zone",
+        "node": "I30",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.67,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I31.CZ",
+        "kind": "conflict_zone",
+        "node": "I31",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.89,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I32.CZ",
+        "kind": "conflict_zone",
+        "node": "I32",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I33.CZ",
+        "kind": "conflict_zone",
+        "node": "I33",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.4,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I34.CZ",
+        "kind": "conflict_zone",
+        "node": "I34",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.67,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I35.CZ",
+        "kind": "conflict_zone",
+        "node": "I35",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.33,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I40.CZ",
+        "kind": "conflict_zone",
+        "node": "I40",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I41.CZ",
+        "kind": "conflict_zone",
+        "node": "I41",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.61,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I42.CZ",
+        "kind": "conflict_zone",
+        "node": "I42",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I43.CZ",
+        "kind": "conflict_zone",
+        "node": "I43",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.85,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I44.CZ",
+        "kind": "conflict_zone",
+        "node": "I44",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.68,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I45.CZ",
+        "kind": "conflict_zone",
+        "node": "I45",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.61,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I50.CZ",
+        "kind": "conflict_zone",
+        "node": "I50",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I51.CZ",
+        "kind": "conflict_zone",
+        "node": "I51",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I52.CZ",
+        "kind": "conflict_zone",
+        "node": "I52",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.31,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I53.CZ",
+        "kind": "conflict_zone",
+        "node": "I53",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I54.CZ",
+        "kind": "conflict_zone",
+        "node": "I54",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.72,
+        "security_risk": 0.0
+      },
+      {
+        "code": "I55.CZ",
+        "kind": "conflict_zone",
+        "node": "I55",
+        "capacity": 1,
+        "separation_s": 5.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0001.B1",
+        "kind": "bay",
+        "node": "T0001",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.16,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0102.B1",
+        "kind": "bay",
+        "node": "T0102",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0102.B2",
+        "kind": "bay",
+        "node": "T0102",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0203.B1",
+        "kind": "bay",
+        "node": "T0203",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0203.B2",
+        "kind": "bay",
+        "node": "T0203",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.25,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0304.B1",
+        "kind": "bay",
+        "node": "T0304",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.2,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0405.B1",
+        "kind": "bay",
+        "node": "T0405",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.36,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2021.B1",
+        "kind": "bay",
+        "node": "T2021",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.47,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2021.B2",
+        "kind": "bay",
+        "node": "T2021",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2122.B1",
+        "kind": "bay",
+        "node": "T2122",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.12,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2122.B2",
+        "kind": "bay",
+        "node": "T2122",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2223.B1",
+        "kind": "bay",
+        "node": "T2223",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.15,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2223.B2",
+        "kind": "bay",
+        "node": "T2223",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.49,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2324.B1",
+        "kind": "bay",
+        "node": "T2324",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.24,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2425.B1",
+        "kind": "bay",
+        "node": "T2425",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4041.B1",
+        "kind": "bay",
+        "node": "T4041",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.39,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4142.B1",
+        "kind": "bay",
+        "node": "T4142",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.24,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4243.B1",
+        "kind": "bay",
+        "node": "T4243",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.4,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4344.B1",
+        "kind": "bay",
+        "node": "T4344",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.31,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4445.B1",
+        "kind": "bay",
+        "node": "T4445",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.23,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0111.B1",
+        "kind": "bay",
+        "node": "T0111",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.34,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0111.B2",
+        "kind": "bay",
+        "node": "T0111",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.29,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T1121.B1",
+        "kind": "bay",
+        "node": "T1121",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.17,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2131.B1",
+        "kind": "bay",
+        "node": "T2131",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T3141.B1",
+        "kind": "bay",
+        "node": "T3141",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.2,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T3141.B2",
+        "kind": "bay",
+        "node": "T3141",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.18,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4151.B1",
+        "kind": "bay",
+        "node": "T4151",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.48,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4151.B2",
+        "kind": "bay",
+        "node": "T4151",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0313.B1",
+        "kind": "bay",
+        "node": "T0313",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.48,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T1323.B1",
+        "kind": "bay",
+        "node": "T1323",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.23,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2333.B1",
+        "kind": "bay",
+        "node": "T2333",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.36,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T3343.B1",
+        "kind": "bay",
+        "node": "T3343",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.39,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T3343.B2",
+        "kind": "bay",
+        "node": "T3343",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4353.B1",
+        "kind": "bay",
+        "node": "T4353",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.25,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T0515.B1",
+        "kind": "bay",
+        "node": "T0515",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T1525.B1",
+        "kind": "bay",
+        "node": "T1525",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.13,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2535.B1",
+        "kind": "bay",
+        "node": "T2535",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.15,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T2535.B2",
+        "kind": "bay",
+        "node": "T2535",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.13,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T3545.B1",
+        "kind": "bay",
+        "node": "T3545",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.45,
+        "security_risk": 0.0
+      },
+      {
+        "code": "T4555.B1",
+        "kind": "bay",
+        "node": "T4555",
+        "capacity": 1,
+        "separation_s": 10.0,
+        "safety_risk": 0.25,
+        "security_risk": 0.0
+      }
+    ]
+  },
+  "vehicle_types": [
+    {
+      "code": "BUS",
+      "name": "Bus",
+      "speed_mps": 8.0,
+      "priority_weight": 1.0,
+      "capacity": 90
+    },
+    {
+      "code": "BRT",
+      "name": "Rapid bus",
+      "speed_mps": 10.0,
+      "priority_weight": 2.0,
+      "capacity": 140
+    }
+  ],
+  "vehicles": [
+    {
+      "code": "H0A01",
+      "type": "BUS",
+      "release_s": 308.0,
+      "occupancy": 32,
+      "route": [
+        {
+          "node": "I00",
+          "planned_arrival_s": null,
+          "planned_departure_s": 308.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 340.0,
+          "planned_departure_s": 360.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 429.0,
+          "planned_departure_s": 449.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 518.0,
+          "planned_departure_s": 538.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 607.0,
+          "planned_departure_s": 627.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 696.0,
+          "planned_departure_s": 716.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 748.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0B01",
+      "type": "BUS",
+      "release_s": 866.0,
+      "occupancy": 49,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 339.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 371.0,
+          "planned_departure_s": 391.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 460.0,
+          "planned_departure_s": 480.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 549.0,
+          "planned_departure_s": 569.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 638.0,
+          "planned_departure_s": 658.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 727.0,
+          "planned_departure_s": 747.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I00",
+          "planned_arrival_s": 779.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2A01",
+      "type": "BUS",
+      "release_s": 1513.0,
+      "occupancy": 63,
+      "route": [
+        {
+          "node": "I20",
+          "planned_arrival_s": null,
+          "planned_departure_s": 340.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 372.0,
+          "planned_departure_s": 392.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 461.0,
+          "planned_departure_s": 481.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 550.0,
+          "planned_departure_s": 570.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 639.0,
+          "planned_departure_s": 659.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 728.0,
+          "planned_departure_s": 748.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": 780.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2B01",
+      "type": "BUS",
+      "release_s": 370.0,
+      "occupancy": 73,
+      "route": [
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": 370.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 402.0,
+          "planned_departure_s": 422.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 491.0,
+          "planned_departure_s": 511.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 580.0,
+          "planned_departure_s": 600.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 669.0,
+          "planned_departure_s": 689.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 758.0,
+          "planned_departure_s": 778.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I20",
+          "planned_arrival_s": 810.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4A01",
+      "type": "BUS",
+      "release_s": 384.0,
+      "occupancy": 23,
+      "route": [
+        {
+          "node": "I40",
+          "planned_arrival_s": null,
+          "planned_departure_s": 384.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 416.0,
+          "planned_departure_s": 436.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 505.0,
+          "planned_departure_s": 525.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 594.0,
+          "planned_departure_s": 614.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 683.0,
+          "planned_departure_s": 703.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 772.0,
+          "planned_departure_s": 792.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": 824.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4B01",
+      "type": "BUS",
+      "release_s": 1455.0,
+      "occupancy": 26,
+      "route": [
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": 411.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 443.0,
+          "planned_departure_s": 463.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 532.0,
+          "planned_departure_s": 552.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 624.0,
+          "planned_departure_s": 644.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 713.0,
+          "planned_departure_s": 733.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 802.0,
+          "planned_departure_s": 822.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I40",
+          "planned_arrival_s": 854.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1A01",
+      "type": "BRT",
+      "release_s": 1203.0,
+      "occupancy": 66,
+      "route": [
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": 412.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 437.0,
+          "planned_departure_s": 457.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 512.0,
+          "planned_departure_s": 532.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 587.0,
+          "planned_departure_s": 607.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 662.0,
+          "planned_departure_s": 682.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 737.0,
+          "planned_departure_s": 757.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I51",
+          "planned_arrival_s": 782.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1B01",
+      "type": "BRT",
+      "release_s": 432.0,
+      "occupancy": 56,
+      "route": [
+        {
+          "node": "I51",
+          "planned_arrival_s": null,
+          "planned_departure_s": 432.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 457.0,
+          "planned_departure_s": 477.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 532.0,
+          "planned_departure_s": 552.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 617.0,
+          "planned_departure_s": 637.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 692.0,
+          "planned_departure_s": 712.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 767.0,
+          "planned_departure_s": 787.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": 812.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3A01",
+      "type": "BRT",
+      "release_s": 439.0,
+      "occupancy": 61,
+      "route": [
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": 439.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 464.0,
+          "planned_departure_s": 484.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 539.0,
+          "planned_departure_s": 559.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 614.0,
+          "planned_departure_s": 634.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 689.0,
+          "planned_departure_s": 709.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 764.0,
+          "planned_departure_s": 784.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I53",
+          "planned_arrival_s": 809.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3B01",
+      "type": "BRT",
+      "release_s": 1647.0,
+      "occupancy": 79,
+      "route": [
+        {
+          "node": "I53",
+          "planned_arrival_s": null,
+          "planned_departure_s": 465.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 490.0,
+          "planned_departure_s": 510.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 565.0,
+          "planned_departure_s": 585.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 644.0,
+          "planned_departure_s": 664.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 719.0,
+          "planned_departure_s": 739.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 794.0,
+          "planned_departure_s": 814.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": 839.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5A01",
+      "type": "BRT",
+      "release_s": 1094.0,
+      "occupancy": 76,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 489.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 514.0,
+          "planned_departure_s": 534.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 589.0,
+          "planned_departure_s": 609.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 664.0,
+          "planned_departure_s": 684.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 739.0,
+          "planned_departure_s": 759.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 814.0,
+          "planned_departure_s": 834.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I55",
+          "planned_arrival_s": 859.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5B01",
+      "type": "BRT",
+      "release_s": 510.0,
+      "occupancy": 69,
+      "route": [
+        {
+          "node": "I55",
+          "planned_arrival_s": null,
+          "planned_departure_s": 510.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 535.0,
+          "planned_departure_s": 555.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 610.0,
+          "planned_departure_s": 630.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 685.0,
+          "planned_departure_s": 705.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 760.0,
+          "planned_departure_s": 780.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 835.0,
+          "planned_departure_s": 855.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 880.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0A02",
+      "type": "BUS",
+      "release_s": 902.0,
+      "occupancy": 65,
+      "route": [
+        {
+          "node": "I00",
+          "planned_arrival_s": null,
+          "planned_departure_s": 902.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 934.0,
+          "planned_departure_s": 954.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 1023.0,
+          "planned_departure_s": 1043.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 1112.0,
+          "planned_departure_s": 1132.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 1201.0,
+          "planned_departure_s": 1221.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 1290.0,
+          "planned_departure_s": 1310.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 1342.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0B02",
+      "type": "BUS",
+      "release_s": 935.0,
+      "occupancy": 40,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 935.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 967.0,
+          "planned_departure_s": 987.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 1056.0,
+          "planned_departure_s": 1076.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 1145.0,
+          "planned_departure_s": 1165.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 1234.0,
+          "planned_departure_s": 1254.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 1323.0,
+          "planned_departure_s": 1343.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I00",
+          "planned_arrival_s": 1375.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2A02",
+      "type": "BUS",
+      "release_s": 943.0,
+      "occupancy": 56,
+      "route": [
+        {
+          "node": "I20",
+          "planned_arrival_s": null,
+          "planned_departure_s": 943.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 975.0,
+          "planned_departure_s": 995.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 1064.0,
+          "planned_departure_s": 1084.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 1153.0,
+          "planned_departure_s": 1173.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 1242.0,
+          "planned_departure_s": 1262.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 1331.0,
+          "planned_departure_s": 1351.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": 1383.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2B02",
+      "type": "BUS",
+      "release_s": 956.0,
+      "occupancy": 26,
+      "route": [
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": 956.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 988.0,
+          "planned_departure_s": 1008.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 1077.0,
+          "planned_departure_s": 1097.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 1166.0,
+          "planned_departure_s": 1186.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 1255.0,
+          "planned_departure_s": 1275.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 1344.0,
+          "planned_departure_s": 1364.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I20",
+          "planned_arrival_s": 1396.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4A02",
+      "type": "BUS",
+      "release_s": 994.0,
+      "occupancy": 64,
+      "route": [
+        {
+          "node": "I40",
+          "planned_arrival_s": null,
+          "planned_departure_s": 994.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 1026.0,
+          "planned_departure_s": 1046.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 1115.0,
+          "planned_departure_s": 1135.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 1204.0,
+          "planned_departure_s": 1224.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 1293.0,
+          "planned_departure_s": 1313.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 1382.0,
+          "planned_departure_s": 1402.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": 1434.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4B02",
+      "type": "BUS",
+      "release_s": 2170.0,
+      "occupancy": 64,
+      "route": [
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1002.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 1034.0,
+          "planned_departure_s": 1054.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 1123.0,
+          "planned_departure_s": 1143.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 1234.0,
+          "planned_departure_s": 1254.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 1323.0,
+          "planned_departure_s": 1343.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 1412.0,
+          "planned_departure_s": 1432.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I40",
+          "planned_arrival_s": 1464.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1A02",
+      "type": "BRT",
+      "release_s": 1011.0,
+      "occupancy": 61,
+      "route": [
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1011.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 1036.0,
+          "planned_departure_s": 1056.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 1111.0,
+          "planned_departure_s": 1131.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 1186.0,
+          "planned_departure_s": 1206.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 1261.0,
+          "planned_departure_s": 1281.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 1336.0,
+          "planned_departure_s": 1356.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I51",
+          "planned_arrival_s": 1381.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1B02",
+      "type": "BRT",
+      "release_s": 1025.0,
+      "occupancy": 43,
+      "route": [
+        {
+          "node": "I51",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1025.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 1050.0,
+          "planned_departure_s": 1070.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 1125.0,
+          "planned_departure_s": 1145.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 1216.0,
+          "planned_departure_s": 1236.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 1291.0,
+          "planned_departure_s": 1311.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 1366.0,
+          "planned_departure_s": 1386.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": 1411.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3A02",
+      "type": "BRT",
+      "release_s": 2003.0,
+      "occupancy": 39,
+      "route": [
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1040.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 1065.0,
+          "planned_departure_s": 1085.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 1140.0,
+          "planned_departure_s": 1160.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 1215.0,
+          "planned_departure_s": 1235.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 1290.0,
+          "planned_departure_s": 1310.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 1365.0,
+          "planned_departure_s": 1385.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I53",
+          "planned_arrival_s": 1410.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3B02",
+      "type": "BRT",
+      "release_s": 1063.0,
+      "occupancy": 42,
+      "route": [
+        {
+          "node": "I53",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1063.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 1088.0,
+          "planned_departure_s": 1108.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 1163.0,
+          "planned_departure_s": 1183.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 1245.0,
+          "planned_departure_s": 1265.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 1320.0,
+          "planned_departure_s": 1340.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 1395.0,
+          "planned_departure_s": 1415.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": 1440.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5A02",
+      "type": "BRT",
+      "release_s": 1084.0,
+      "occupancy": 17,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1084.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 1109.0,
+          "planned_departure_s": 1129.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 1184.0,
+          "planned_departure_s": 1204.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 1259.0,
+          "planned_departure_s": 1279.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 1334.0,
+          "planned_departure_s": 1354.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 1409.0,
+          "planned_departure_s": 1429.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I55",
+          "planned_arrival_s": 1454.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5B02",
+      "type": "BRT",
+      "release_s": 1097.0,
+      "occupancy": 69,
+      "route": [
+        {
+          "node": "I55",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1097.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 1122.0,
+          "planned_departure_s": 1142.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 1197.0,
+          "planned_departure_s": 1217.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 1272.0,
+          "planned_departure_s": 1292.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 1347.0,
+          "planned_departure_s": 1367.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 1422.0,
+          "planned_departure_s": 1442.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 1467.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0A03",
+      "type": "BUS",
+      "release_s": 1934.0,
+      "occupancy": 50,
+      "route": [
+        {
+          "node": "I00",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1512.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 1544.0,
+          "planned_departure_s": 1564.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 1633.0,
+          "planned_departure_s": 1653.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 1722.0,
+          "planned_departure_s": 1742.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 1811.0,
+          "planned_departure_s": 1831.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 1900.0,
+          "planned_departure_s": 1920.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 1952.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0B03",
+      "type": "BUS",
+      "release_s": 1520.0,
+      "occupancy": 40,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1520.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 1552.0,
+          "planned_departure_s": 1572.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 1641.0,
+          "planned_departure_s": 1661.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 1730.0,
+          "planned_departure_s": 1750.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 1819.0,
+          "planned_departure_s": 1839.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 1908.0,
+          "planned_departure_s": 1928.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I00",
+          "planned_arrival_s": 1960.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2A03",
+      "type": "BUS",
+      "release_s": 2070.0,
+      "occupancy": 50,
+      "route": [
+        {
+          "node": "I20",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1563.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 1595.0,
+          "planned_departure_s": 1615.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 1684.0,
+          "planned_departure_s": 1704.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 1773.0,
+          "planned_departure_s": 1793.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 1862.0,
+          "planned_departure_s": 1882.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 1951.0,
+          "planned_departure_s": 1971.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": 2003.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2B03",
+      "type": "BUS",
+      "release_s": 1887.0,
+      "occupancy": 61,
+      "route": [
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1551.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 1583.0,
+          "planned_departure_s": 1603.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 1672.0,
+          "planned_departure_s": 1692.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 1761.0,
+          "planned_departure_s": 1781.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 1850.0,
+          "planned_departure_s": 1870.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 1939.0,
+          "planned_departure_s": 1959.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I20",
+          "planned_arrival_s": 1991.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4A03",
+      "type": "BUS",
+      "release_s": 1591.0,
+      "occupancy": 39,
+      "route": [
+        {
+          "node": "I40",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1591.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 1623.0,
+          "planned_departure_s": 1643.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 1712.0,
+          "planned_departure_s": 1732.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 1825.0,
+          "planned_departure_s": 1845.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 1914.0,
+          "planned_departure_s": 1934.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 2003.0,
+          "planned_departure_s": 2023.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": 2055.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4B03",
+      "type": "BUS",
+      "release_s": 2283.0,
+      "occupancy": 68,
+      "route": [
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1585.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 1617.0,
+          "planned_departure_s": 1637.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 1706.0,
+          "planned_departure_s": 1726.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 1795.0,
+          "planned_departure_s": 1815.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 1884.0,
+          "planned_departure_s": 1904.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 1973.0,
+          "planned_departure_s": 1993.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I40",
+          "planned_arrival_s": 2025.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1A03",
+      "type": "BRT",
+      "release_s": 1616.0,
+      "occupancy": 74,
+      "route": [
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1616.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 1641.0,
+          "planned_departure_s": 1661.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 1716.0,
+          "planned_departure_s": 1736.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 1791.0,
+          "planned_departure_s": 1811.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 1866.0,
+          "planned_departure_s": 1886.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 1941.0,
+          "planned_departure_s": 1961.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I51",
+          "planned_arrival_s": 1986.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1B03",
+      "type": "BRT",
+      "release_s": 1629.0,
+      "occupancy": 40,
+      "route": [
+        {
+          "node": "I51",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1629.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 1654.0,
+          "planned_departure_s": 1674.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 1729.0,
+          "planned_departure_s": 1749.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 1821.0,
+          "planned_departure_s": 1841.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 1896.0,
+          "planned_departure_s": 1916.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 1971.0,
+          "planned_departure_s": 1991.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": 2016.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3A03",
+      "type": "BRT",
+      "release_s": 2178.0,
+      "occupancy": 23,
+      "route": [
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1659.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 1684.0,
+          "planned_departure_s": 1704.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 1759.0,
+          "planned_departure_s": 1810.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 1865.0,
+          "planned_departure_s": 1885.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 1940.0,
+          "planned_departure_s": 1960.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 2015.0,
+          "planned_departure_s": 2035.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I53",
+          "planned_arrival_s": 2060.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3B03",
+      "type": "BRT",
+      "release_s": 2114.0,
+      "occupancy": 64,
+      "route": [
+        {
+          "node": "I53",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1653.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 1678.0,
+          "planned_departure_s": 1698.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 1753.0,
+          "planned_departure_s": 1773.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 1828.0,
+          "planned_departure_s": 1848.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 1903.0,
+          "planned_departure_s": 1923.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 1978.0,
+          "planned_departure_s": 1998.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": 2023.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5A03",
+      "type": "BRT",
+      "release_s": 1697.0,
+      "occupancy": 79,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1697.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 1722.0,
+          "planned_departure_s": 1742.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 1797.0,
+          "planned_departure_s": 1817.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 1872.0,
+          "planned_departure_s": 1892.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 1947.0,
+          "planned_departure_s": 1967.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 2022.0,
+          "planned_departure_s": 2042.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I55",
+          "planned_arrival_s": 2067.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5B03",
+      "type": "BRT",
+      "release_s": 2677.0,
+      "occupancy": 24,
+      "route": [
+        {
+          "node": "I55",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1690.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 1715.0,
+          "planned_departure_s": 1735.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 1790.0,
+          "planned_departure_s": 1810.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 1865.0,
+          "planned_departure_s": 1885.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 1940.0,
+          "planned_departure_s": 1960.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 2015.0,
+          "planned_departure_s": 2035.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 2060.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0A04",
+      "type": "BUS",
+      "release_s": 3123.0,
+      "occupancy": 61,
+      "route": [
+        {
+          "node": "I00",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2110.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 2142.0,
+          "planned_departure_s": 2162.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 2231.0,
+          "planned_departure_s": 2251.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 2320.0,
+          "planned_departure_s": 2340.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 2409.0,
+          "planned_departure_s": 2429.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 2498.0,
+          "planned_departure_s": 2518.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 2550.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0B04",
+      "type": "BUS",
+      "release_s": 2144.0,
+      "occupancy": 68,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2144.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 2176.0,
+          "planned_departure_s": 2196.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 2265.0,
+          "planned_departure_s": 2285.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 2354.0,
+          "planned_departure_s": 2374.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 2443.0,
+          "planned_departure_s": 2463.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 2532.0,
+          "planned_departure_s": 2552.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I00",
+          "planned_arrival_s": 2584.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2A04",
+      "type": "BUS",
+      "release_s": 2145.0,
+      "occupancy": 74,
+      "route": [
+        {
+          "node": "I20",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2145.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 2177.0,
+          "planned_departure_s": 2197.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 2266.0,
+          "planned_departure_s": 2286.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 2355.0,
+          "planned_departure_s": 2375.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 2444.0,
+          "planned_departure_s": 2464.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 2533.0,
+          "planned_departure_s": 2553.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": 2585.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2B04",
+      "type": "BUS",
+      "release_s": 2158.0,
+      "occupancy": 23,
+      "route": [
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2158.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 2190.0,
+          "planned_departure_s": 2210.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 2279.0,
+          "planned_departure_s": 2299.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 2368.0,
+          "planned_departure_s": 2388.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 2457.0,
+          "planned_departure_s": 2477.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 2546.0,
+          "planned_departure_s": 2566.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I20",
+          "planned_arrival_s": 2598.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4A04",
+      "type": "BUS",
+      "release_s": 2181.0,
+      "occupancy": 20,
+      "route": [
+        {
+          "node": "I40",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2181.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 2213.0,
+          "planned_departure_s": 2233.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 2302.0,
+          "planned_departure_s": 2322.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 2391.0,
+          "planned_departure_s": 2411.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 2480.0,
+          "planned_departure_s": 2500.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 2569.0,
+          "planned_departure_s": 2589.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": 2621.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4B04",
+      "type": "BUS",
+      "release_s": 2953.0,
+      "occupancy": 79,
+      "route": [
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2205.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 2237.0,
+          "planned_departure_s": 2257.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 2326.0,
+          "planned_departure_s": 2346.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 2421.0,
+          "planned_departure_s": 2441.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 2510.0,
+          "planned_departure_s": 2530.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 2599.0,
+          "planned_departure_s": 2619.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I40",
+          "planned_arrival_s": 2651.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1A04",
+      "type": "BRT",
+      "release_s": 2214.0,
+      "occupancy": 22,
+      "route": [
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2214.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 2239.0,
+          "planned_departure_s": 2259.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 2314.0,
+          "planned_departure_s": 2334.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 2389.0,
+          "planned_departure_s": 2409.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 2464.0,
+          "planned_departure_s": 2484.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 2539.0,
+          "planned_departure_s": 2559.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I51",
+          "planned_arrival_s": 2584.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1B04",
+      "type": "BRT",
+      "release_s": 2224.0,
+      "occupancy": 26,
+      "route": [
+        {
+          "node": "I51",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2224.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 2249.0,
+          "planned_departure_s": 2269.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 2324.0,
+          "planned_departure_s": 2344.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 2419.0,
+          "planned_departure_s": 2439.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 2494.0,
+          "planned_departure_s": 2514.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 2569.0,
+          "planned_departure_s": 2589.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": 2614.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3A04",
+      "type": "BRT",
+      "release_s": 3008.0,
+      "occupancy": 52,
+      "route": [
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2252.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 2277.0,
+          "planned_departure_s": 2297.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 2352.0,
+          "planned_departure_s": 2372.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 2427.0,
+          "planned_departure_s": 2447.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 2502.0,
+          "planned_departure_s": 2522.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 2577.0,
+          "planned_departure_s": 2597.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I53",
+          "planned_arrival_s": 2622.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3B04",
+      "type": "BRT",
+      "release_s": 3429.0,
+      "occupancy": 44,
+      "route": [
+        {
+          "node": "I53",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2281.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 2306.0,
+          "planned_departure_s": 2326.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 2381.0,
+          "planned_departure_s": 2401.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 2457.0,
+          "planned_departure_s": 2477.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 2532.0,
+          "planned_departure_s": 2552.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 2607.0,
+          "planned_departure_s": 2627.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": 2652.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5A04",
+      "type": "BRT",
+      "release_s": 2297.0,
+      "occupancy": 63,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2297.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 2322.0,
+          "planned_departure_s": 2342.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 2397.0,
+          "planned_departure_s": 2417.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 2472.0,
+          "planned_departure_s": 2492.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 2547.0,
+          "planned_departure_s": 2567.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 2622.0,
+          "planned_departure_s": 2642.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I55",
+          "planned_arrival_s": 2667.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5B04",
+      "type": "BRT",
+      "release_s": 2312.0,
+      "occupancy": 27,
+      "route": [
+        {
+          "node": "I55",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2312.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 2337.0,
+          "planned_departure_s": 2357.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 2412.0,
+          "planned_departure_s": 2432.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 2487.0,
+          "planned_departure_s": 2507.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 2562.0,
+          "planned_departure_s": 2582.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 2637.0,
+          "planned_departure_s": 2657.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 2682.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0A05",
+      "type": "BUS",
+      "release_s": 2713.0,
+      "occupancy": 74,
+      "route": [
+        {
+          "node": "I00",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2713.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 2745.0,
+          "planned_departure_s": 2765.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 2834.0,
+          "planned_departure_s": 2854.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 2923.0,
+          "planned_departure_s": 2943.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 3012.0,
+          "planned_departure_s": 3032.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 3101.0,
+          "planned_departure_s": 3121.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 3153.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H0B05",
+      "type": "BUS",
+      "release_s": 3140.0,
+      "occupancy": 29,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2739.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0405",
+          "planned_arrival_s": 2771.0,
+          "planned_departure_s": 2791.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I04",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0304",
+          "planned_arrival_s": 2860.0,
+          "planned_departure_s": 2880.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0203",
+          "planned_arrival_s": 2949.0,
+          "planned_departure_s": 2969.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I02",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0102",
+          "planned_arrival_s": 3038.0,
+          "planned_departure_s": 3058.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0001",
+          "planned_arrival_s": 3127.0,
+          "planned_departure_s": 3147.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I00",
+          "planned_arrival_s": 3179.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2A05",
+      "type": "BUS",
+      "release_s": 3883.0,
+      "occupancy": 64,
+      "route": [
+        {
+          "node": "I20",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2759.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 2791.0,
+          "planned_departure_s": 2811.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 2880.0,
+          "planned_departure_s": 2900.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 2969.0,
+          "planned_departure_s": 2989.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 3058.0,
+          "planned_departure_s": 3078.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 3147.0,
+          "planned_departure_s": 3167.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": 3199.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H2B05",
+      "type": "BUS",
+      "release_s": 2755.0,
+      "occupancy": 19,
+      "route": [
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2755.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T2425",
+          "planned_arrival_s": 2787.0,
+          "planned_departure_s": 2807.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I24",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2324",
+          "planned_arrival_s": 2876.0,
+          "planned_departure_s": 2896.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2223",
+          "planned_arrival_s": 2965.0,
+          "planned_departure_s": 2985.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I22",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2122",
+          "planned_arrival_s": 3054.0,
+          "planned_departure_s": 3074.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2021",
+          "planned_arrival_s": 3143.0,
+          "planned_departure_s": 3163.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I20",
+          "planned_arrival_s": 3195.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4A05",
+      "type": "BUS",
+      "release_s": 3686.0,
+      "occupancy": 45,
+      "route": [
+        {
+          "node": "I40",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2775.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 2807.0,
+          "planned_departure_s": 2827.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 2896.0,
+          "planned_departure_s": 2916.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 2985.0,
+          "planned_departure_s": 3005.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 3074.0,
+          "planned_departure_s": 3094.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 3163.0,
+          "planned_departure_s": 3183.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": 3215.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "H4B05",
+      "type": "BUS",
+      "release_s": 2789.0,
+      "occupancy": 17,
+      "route": [
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2789.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4445",
+          "planned_arrival_s": 2821.0,
+          "planned_departure_s": 2841.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I44",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4344",
+          "planned_arrival_s": 2910.0,
+          "planned_departure_s": 2930.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4243",
+          "planned_arrival_s": 3015.0,
+          "planned_departure_s": 3035.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I42",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4142",
+          "planned_arrival_s": 3104.0,
+          "planned_departure_s": 3124.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4041",
+          "planned_arrival_s": 3193.0,
+          "planned_departure_s": 3213.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I40",
+          "planned_arrival_s": 3245.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1A05",
+      "type": "BRT",
+      "release_s": 3607.0,
+      "occupancy": 35,
+      "route": [
+        {
+          "node": "I01",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2817.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 2842.0,
+          "planned_departure_s": 2862.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 2917.0,
+          "planned_departure_s": 2937.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 2992.0,
+          "planned_departure_s": 3012.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 3067.0,
+          "planned_departure_s": 3087.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 3142.0,
+          "planned_departure_s": 3162.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I51",
+          "planned_arrival_s": 3187.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V1B05",
+      "type": "BRT",
+      "release_s": 3317.0,
+      "occupancy": 35,
+      "route": [
+        {
+          "node": "I51",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2830.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4151",
+          "planned_arrival_s": 2855.0,
+          "planned_departure_s": 2875.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I41",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3141",
+          "planned_arrival_s": 2930.0,
+          "planned_departure_s": 2950.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I31",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2131",
+          "planned_arrival_s": 3022.0,
+          "planned_departure_s": 3042.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I21",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1121",
+          "planned_arrival_s": 3097.0,
+          "planned_departure_s": 3117.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I11",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0111",
+          "planned_arrival_s": 3172.0,
+          "planned_departure_s": 3192.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I01",
+          "planned_arrival_s": 3217.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3A05",
+      "type": "BRT",
+      "release_s": 2849.0,
+      "occupancy": 61,
+      "route": [
+        {
+          "node": "I03",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2849.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 2874.0,
+          "planned_departure_s": 2894.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 2949.0,
+          "planned_departure_s": 2969.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 3024.0,
+          "planned_departure_s": 3044.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 3099.0,
+          "planned_departure_s": 3119.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 3174.0,
+          "planned_departure_s": 3194.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I53",
+          "planned_arrival_s": 3219.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V3B05",
+      "type": "BRT",
+      "release_s": 2860.0,
+      "occupancy": 44,
+      "route": [
+        {
+          "node": "I53",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2860.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4353",
+          "planned_arrival_s": 2885.0,
+          "planned_departure_s": 2905.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I43",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3343",
+          "planned_arrival_s": 2960.0,
+          "planned_departure_s": 2980.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I33",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2333",
+          "planned_arrival_s": 3054.0,
+          "planned_departure_s": 3074.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I23",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1323",
+          "planned_arrival_s": 3129.0,
+          "planned_departure_s": 3149.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I13",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0313",
+          "planned_arrival_s": 3204.0,
+          "planned_departure_s": 3224.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I03",
+          "planned_arrival_s": 3249.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5A05",
+      "type": "BRT",
+      "release_s": 2891.0,
+      "occupancy": 18,
+      "route": [
+        {
+          "node": "I05",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2891.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 2916.0,
+          "planned_departure_s": 2936.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 2991.0,
+          "planned_departure_s": 3011.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 3066.0,
+          "planned_departure_s": 3086.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 3141.0,
+          "planned_departure_s": 3161.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 3216.0,
+          "planned_departure_s": 3236.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I55",
+          "planned_arrival_s": 3261.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "V5B05",
+      "type": "BRT",
+      "release_s": 2915.0,
+      "occupancy": 79,
+      "route": [
+        {
+          "node": "I55",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2915.0,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        },
+        {
+          "node": "T4555",
+          "planned_arrival_s": 2940.0,
+          "planned_departure_s": 2960.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I45",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T3545",
+          "planned_arrival_s": 3015.0,
+          "planned_departure_s": 3035.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I35",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T2535",
+          "planned_arrival_s": 3090.0,
+          "planned_departure_s": 3110.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I25",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T1525",
+          "planned_arrival_s": 3165.0,
+          "planned_departure_s": 3185.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I15",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 5.0,
+          "commercial": false
+        },
+        {
+          "node": "T0515",
+          "planned_arrival_s": 3240.0,
+          "planned_departure_s": 3260.0,
+          "min_dwell_s": 20.0,
+          "commercial": true
+        },
+        {
+          "node": "I05",
+          "planned_arrival_s": 3285.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 10.0,
+          "commercial": true
+        }
+      ]
+    }
+  ],
+  "generator": {
+    "mode": "urban",
+    "size": "large",
+    "n_vehicles": 60,
+    "perturbation": "high",
+    "seed": 7,
+    "name": "Urban corridor \u2013 6x6 grid, 6 lines"
+  }
+}

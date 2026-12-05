@@ -1,0 +1,3234 @@
+{
+  "format_version": "1.0",
+  "name": "Railway medium \u2013 line with branch",
+  "mode": "railway",
+  "description": "Synthetic railway line with single-track section(s); risk scores are synthetic.",
+  "synthetic": true,
+  "horizon_s": 14400.0,
+  "rules": {
+    "headway_buffer_ratio": 0.5,
+    "crowding_weight": 0.01,
+    "default_platform_separation_s": 60.0,
+    "intergreen_s": 5.0,
+    "max_buffer_s": 300.0,
+    "punctuality_threshold_s": 180.0
+  },
+  "time_of_day_factors": [
+    [
+      0.0,
+      1800.0,
+      1.3
+    ],
+    [
+      10800.0,
+      43200.0,
+      1.5
+    ]
+  ],
+  "network": {
+    "nodes": [
+      {
+        "code": "S0",
+        "name": "Alder",
+        "kind": "station",
+        "x": 0.0,
+        "y": 0.0,
+        "security_risk": 0.18,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S1",
+        "name": "Birch",
+        "kind": "station",
+        "x": 9000.0,
+        "y": 0.0,
+        "security_risk": 0.64,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S2",
+        "name": "Cedar",
+        "kind": "station",
+        "x": 21000.0,
+        "y": 0.0,
+        "security_risk": 0.12,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S3",
+        "name": "Dover",
+        "kind": "station",
+        "x": 32500.0,
+        "y": 0.0,
+        "security_risk": 0.34,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S4",
+        "name": "Elm",
+        "kind": "station",
+        "x": 43500.0,
+        "y": 0.0,
+        "security_risk": 0.55,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S5",
+        "name": "Fenwick",
+        "kind": "station",
+        "x": 52000.0,
+        "y": 0.0,
+        "security_risk": 0.54,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S6",
+        "name": "Garrow",
+        "kind": "station",
+        "x": 60000.0,
+        "y": 0.0,
+        "security_risk": 0.26,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S7",
+        "name": "Hollin",
+        "kind": "station",
+        "x": 68500.0,
+        "y": 0.0,
+        "security_risk": 0.09,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S8",
+        "name": "Ivel",
+        "kind": "station",
+        "x": 79500.0,
+        "y": 0.0,
+        "security_risk": 0.28,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "S9",
+        "name": "Juniper",
+        "kind": "station",
+        "x": 85500.0,
+        "y": 0.0,
+        "security_risk": 0.22,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "B1",
+        "name": "Branch 1",
+        "kind": "station",
+        "x": 49500.0,
+        "y": 6000.0,
+        "security_risk": 0.38,
+        "crowd_threshold": 2
+      },
+      {
+        "code": "B2",
+        "name": "Branch 2",
+        "kind": "station",
+        "x": 55500.0,
+        "y": 12000.0,
+        "security_risk": 0.25,
+        "crowd_threshold": 2
+      }
+    ],
+    "links": [
+      {
+        "code": "S0-S1",
+        "from_node": "S0",
+        "to_node": "S1",
+        "length_m": 9000.0,
+        "single_track": false,
+        "capacity": 3,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.66,
+        "security_risk": 0.16
+      },
+      {
+        "code": "S1-S2",
+        "from_node": "S1",
+        "to_node": "S2",
+        "length_m": 12000.0,
+        "single_track": false,
+        "capacity": 4,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.59,
+        "security_risk": 0.16
+      },
+      {
+        "code": "S2-S3",
+        "from_node": "S2",
+        "to_node": "S3",
+        "length_m": 11500.0,
+        "single_track": true,
+        "capacity": 3,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.58,
+        "security_risk": 0.15
+      },
+      {
+        "code": "S3-S4",
+        "from_node": "S3",
+        "to_node": "S4",
+        "length_m": 11000.0,
+        "single_track": true,
+        "capacity": 3,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.09
+      },
+      {
+        "code": "S4-S5",
+        "from_node": "S4",
+        "to_node": "S5",
+        "length_m": 8500.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.42,
+        "security_risk": 0.09
+      },
+      {
+        "code": "S5-S6",
+        "from_node": "S5",
+        "to_node": "S6",
+        "length_m": 8000.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.09
+      },
+      {
+        "code": "S6-S7",
+        "from_node": "S6",
+        "to_node": "S7",
+        "length_m": 8500.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.06
+      },
+      {
+        "code": "S7-S8",
+        "from_node": "S7",
+        "to_node": "S8",
+        "length_m": 11000.0,
+        "single_track": false,
+        "capacity": 3,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.67,
+        "security_risk": 0.13
+      },
+      {
+        "code": "S8-S9",
+        "from_node": "S8",
+        "to_node": "S9",
+        "length_m": 6000.0,
+        "single_track": false,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 60.0,
+        "safety_risk": 0.27,
+        "security_risk": 0.13
+      },
+      {
+        "code": "S4-B1",
+        "from_node": "S4",
+        "to_node": "B1",
+        "length_m": 8500.0,
+        "single_track": true,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 90.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.1
+      },
+      {
+        "code": "B1-B2",
+        "from_node": "B1",
+        "to_node": "B2",
+        "length_m": 8500.0,
+        "single_track": true,
+        "capacity": 2,
+        "headway_s": 180.0,
+        "clearance_s": 90.0,
+        "safety_risk": 0.6,
+        "security_risk": 0.1
+      }
+    ],
+    "resources": [
+      {
+        "code": "S0.P1",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.44,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S0.P2",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.38,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S0.P3",
+        "kind": "platform",
+        "node": "S0",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.14,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S1.P1",
+        "kind": "platform",
+        "node": "S1",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.25,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S1.P2",
+        "kind": "platform",
+        "node": "S1",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.47,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S2.P1",
+        "kind": "platform",
+        "node": "S2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S2.P2",
+        "kind": "platform",
+        "node": "S2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.13,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S3.P1",
+        "kind": "platform",
+        "node": "S3",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.46,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S3.P2",
+        "kind": "platform",
+        "node": "S3",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.41,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S4.P1",
+        "kind": "platform",
+        "node": "S4",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.37,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S4.P2",
+        "kind": "platform",
+        "node": "S4",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.4,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S4.P3",
+        "kind": "platform",
+        "node": "S4",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.49,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S5.P1",
+        "kind": "platform",
+        "node": "S5",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.29,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S5.P2",
+        "kind": "platform",
+        "node": "S5",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.19,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S6.P1",
+        "kind": "platform",
+        "node": "S6",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.22,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S6.P2",
+        "kind": "platform",
+        "node": "S6",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.43,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S7.P1",
+        "kind": "platform",
+        "node": "S7",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.18,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S7.P2",
+        "kind": "platform",
+        "node": "S7",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.1,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S8.P1",
+        "kind": "platform",
+        "node": "S8",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.28,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S8.P2",
+        "kind": "platform",
+        "node": "S8",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.33,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S9.P1",
+        "kind": "platform",
+        "node": "S9",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.41,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S9.P2",
+        "kind": "platform",
+        "node": "S9",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.35,
+        "security_risk": 0.0
+      },
+      {
+        "code": "S9.P3",
+        "kind": "platform",
+        "node": "S9",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.32,
+        "security_risk": 0.0
+      },
+      {
+        "code": "B1.P1",
+        "kind": "platform",
+        "node": "B1",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      },
+      {
+        "code": "B1.P2",
+        "kind": "platform",
+        "node": "B1",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      },
+      {
+        "code": "B2.P1",
+        "kind": "platform",
+        "node": "B2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      },
+      {
+        "code": "B2.P2",
+        "kind": "platform",
+        "node": "B2",
+        "capacity": 1,
+        "separation_s": 60.0,
+        "safety_risk": 0.3,
+        "security_risk": 0.0
+      }
+    ]
+  },
+  "vehicle_types": [
+    {
+      "code": "IC",
+      "name": "Intercity",
+      "speed_mps": 44.0,
+      "priority_weight": 3.0,
+      "capacity": 600
+    },
+    {
+      "code": "RE",
+      "name": "Regional",
+      "speed_mps": 30.0,
+      "priority_weight": 2.0,
+      "capacity": 300
+    },
+    {
+      "code": "FR",
+      "name": "Freight",
+      "speed_mps": 22.0,
+      "priority_weight": 1.0,
+      "capacity": 0
+    }
+  ],
+  "vehicles": [
+    {
+      "code": "IC100",
+      "type": "IC",
+      "release_s": 616.0,
+      "occupancy": 430,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 616.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 1094.0,
+          "planned_departure_s": 1184.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 1696.0,
+          "planned_departure_s": 1786.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 2162.0,
+          "planned_departure_s": 2252.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 2696.0,
+          "planned_departure_s": 2786.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 2923.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE101",
+      "type": "RE",
+      "release_s": 1125.0,
+      "occupancy": 276,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 861.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 1161.0,
+          "planned_departure_s": 1206.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 1606.0,
+          "planned_departure_s": 1651.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 2035.0,
+          "planned_departure_s": 2080.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 2447.0,
+          "planned_departure_s": 2492.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 2776.0,
+          "planned_departure_s": 2821.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 3088.0,
+          "planned_departure_s": 3133.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 3417.0,
+          "planned_departure_s": 3462.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 3829.0,
+          "planned_departure_s": 3874.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 4074.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR102",
+      "type": "FR",
+      "release_s": 1351.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1065.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 4955.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE103",
+      "type": "RE",
+      "release_s": 1379.0,
+      "occupancy": 86,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1379.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 1679.0,
+          "planned_departure_s": 1801.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 2201.0,
+          "planned_departure_s": 2340.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 2724.0,
+          "planned_departure_s": 2857.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 3224.0,
+          "planned_departure_s": 3269.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 3553.0,
+          "planned_departure_s": 3598.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B2",
+          "planned_arrival_s": 3882.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC104",
+      "type": "IC",
+      "release_s": 1508.0,
+      "occupancy": 496,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1508.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 1895.0,
+          "planned_departure_s": 1985.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 2361.0,
+          "planned_departure_s": 2451.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 3534.0,
+          "planned_departure_s": 3624.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 4159.0,
+          "planned_departure_s": 4249.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 4454.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE105",
+      "type": "RE",
+      "release_s": 1802.0,
+      "occupancy": 263,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1802.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 2002.0,
+          "planned_departure_s": 2047.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 2414.0,
+          "planned_departure_s": 2459.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 2743.0,
+          "planned_departure_s": 2788.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 3055.0,
+          "planned_departure_s": 3100.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 3384.0,
+          "planned_departure_s": 3464.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 3831.0,
+          "planned_departure_s": 3876.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 4260.0,
+          "planned_departure_s": 4305.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 4705.0,
+          "planned_departure_s": 4750.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 5050.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR106",
+      "type": "FR",
+      "release_s": 2483.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 1982.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 5872.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE107",
+      "type": "RE",
+      "release_s": 2235.0,
+      "occupancy": 181,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2235.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 2435.0,
+          "planned_departure_s": 2568.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 2935.0,
+          "planned_departure_s": 3038.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 3322.0,
+          "planned_departure_s": 3419.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 3686.0,
+          "planned_departure_s": 3789.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 4073.0,
+          "planned_departure_s": 4206.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 4573.0,
+          "planned_departure_s": 4712.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 5096.0,
+          "planned_departure_s": 5242.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 5642.0,
+          "planned_departure_s": 5752.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 6052.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC108",
+      "type": "IC",
+      "release_s": 2454.0,
+      "occupancy": 548,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2454.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 2932.0,
+          "planned_departure_s": 3022.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 4883.0,
+          "planned_departure_s": 4973.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 5349.0,
+          "planned_departure_s": 5439.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 5883.0,
+          "planned_departure_s": 5973.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 6110.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE109",
+      "type": "RE",
+      "release_s": 2634.0,
+      "occupancy": 163,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2634.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 2934.0,
+          "planned_departure_s": 2979.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 3379.0,
+          "planned_departure_s": 5156.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 5540.0,
+          "planned_departure_s": 5585.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 5952.0,
+          "planned_departure_s": 5997.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 6281.0,
+          "planned_departure_s": 6326.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B2",
+          "planned_arrival_s": 6610.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR110",
+      "type": "FR",
+      "release_s": 2897.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 2897.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 8270.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE111",
+      "type": "RE",
+      "release_s": 4430.0,
+      "occupancy": 101,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 4430.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 4730.0,
+          "planned_departure_s": 4996.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 5396.0,
+          "planned_departure_s": 5655.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 6039.0,
+          "planned_departure_s": 6172.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 6539.0,
+          "planned_departure_s": 6642.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 6926.0,
+          "planned_departure_s": 7023.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 7290.0,
+          "planned_departure_s": 7393.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 7677.0,
+          "planned_departure_s": 7810.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 8177.0,
+          "planned_departure_s": 8250.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 8450.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC112",
+      "type": "IC",
+      "release_s": 3250.0,
+      "occupancy": 481,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 3250.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 3637.0,
+          "planned_departure_s": 3727.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 4103.0,
+          "planned_departure_s": 4193.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 5193.0,
+          "planned_departure_s": 6099.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 6634.0,
+          "planned_departure_s": 6724.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 6929.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE113",
+      "type": "RE",
+      "release_s": 3878.0,
+      "occupancy": 223,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 3543.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 3743.0,
+          "planned_departure_s": 3788.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 4155.0,
+          "planned_departure_s": 4200.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 4484.0,
+          "planned_departure_s": 4529.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 4796.0,
+          "planned_departure_s": 4841.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 5125.0,
+          "planned_departure_s": 6599.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 6966.0,
+          "planned_departure_s": 7011.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 7395.0,
+          "planned_departure_s": 7440.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 7840.0,
+          "planned_departure_s": 7885.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 8185.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR114",
+      "type": "FR",
+      "release_s": 3723.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 3723.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 8758.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE115",
+      "type": "RE",
+      "release_s": 4012.0,
+      "occupancy": 179,
+      "route": [
+        {
+          "node": "B2",
+          "planned_arrival_s": null,
+          "planned_departure_s": 4012.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 4296.0,
+          "planned_departure_s": 6375.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 6659.0,
+          "planned_departure_s": 7092.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 7459.0,
+          "planned_departure_s": 7598.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 7982.0,
+          "planned_departure_s": 8128.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 8528.0,
+          "planned_departure_s": 8638.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 8938.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC116",
+      "type": "IC",
+      "release_s": 4705.0,
+      "occupancy": 398,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 4705.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 5576.0,
+          "planned_departure_s": 6421.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 7769.0,
+          "planned_departure_s": 7859.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 8235.0,
+          "planned_departure_s": 8325.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 8769.0,
+          "planned_departure_s": 8859.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 8996.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE117",
+      "type": "RE",
+      "release_s": 5087.0,
+      "occupancy": 127,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 4885.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 5185.0,
+          "planned_departure_s": 6081.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 6481.0,
+          "planned_departure_s": 8042.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 8426.0,
+          "planned_departure_s": 8471.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 8838.0,
+          "planned_departure_s": 8883.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 9167.0,
+          "planned_departure_s": 9212.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 9479.0,
+          "planned_departure_s": 9524.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 9808.0,
+          "planned_departure_s": 9853.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 10220.0,
+          "planned_departure_s": 10265.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 10465.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR118",
+      "type": "FR",
+      "release_s": 6130.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 5731.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 11156.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE119",
+      "type": "RE",
+      "release_s": 7316.0,
+      "occupancy": 271,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7316.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 7616.0,
+          "planned_departure_s": 7882.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 8282.0,
+          "planned_departure_s": 8541.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 8925.0,
+          "planned_departure_s": 9058.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 9425.0,
+          "planned_departure_s": 9528.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 9812.0,
+          "planned_departure_s": 9909.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 10176.0,
+          "planned_departure_s": 10279.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 10563.0,
+          "planned_departure_s": 10696.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 11063.0,
+          "planned_departure_s": 11136.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 11336.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC120",
+      "type": "IC",
+      "release_s": 5010.0,
+      "occupancy": 352,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 5010.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 5397.0,
+          "planned_departure_s": 5487.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 5863.0,
+          "planned_departure_s": 6645.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 8079.0,
+          "planned_departure_s": 8985.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 9520.0,
+          "planned_departure_s": 9610.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 9815.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE121",
+      "type": "RE",
+      "release_s": 6700.0,
+      "occupancy": 153,
+      "route": [
+        {
+          "node": "B2",
+          "planned_arrival_s": null,
+          "planned_departure_s": 6700.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 6984.0,
+          "planned_departure_s": 7029.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 7313.0,
+          "planned_departure_s": 9485.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 9852.0,
+          "planned_departure_s": 9897.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 10281.0,
+          "planned_departure_s": 10326.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 10726.0,
+          "planned_departure_s": 10771.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 11071.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR122",
+      "type": "FR",
+      "release_s": 5549.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 5549.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 11644.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE123",
+      "type": "RE",
+      "release_s": 6398.0,
+      "occupancy": 232,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 5802.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 6002.0,
+          "planned_departure_s": 6135.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 6502.0,
+          "planned_departure_s": 6605.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 6889.0,
+          "planned_departure_s": 7295.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 7562.0,
+          "planned_departure_s": 9261.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 9545.0,
+          "planned_departure_s": 9978.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 10345.0,
+          "planned_departure_s": 10484.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 10868.0,
+          "planned_departure_s": 11014.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 11414.0,
+          "planned_departure_s": 11524.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 11824.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC124",
+      "type": "IC",
+      "release_s": 7737.0,
+      "occupancy": 329,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7737.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 8462.0,
+          "planned_departure_s": 9307.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 10655.0,
+          "planned_departure_s": 10745.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 11121.0,
+          "planned_departure_s": 11211.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 11655.0,
+          "planned_departure_s": 11745.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 11882.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE125",
+      "type": "RE",
+      "release_s": 8513.0,
+      "occupancy": 237,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7949.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 8249.0,
+          "planned_departure_s": 8967.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 9367.0,
+          "planned_departure_s": 10928.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 11312.0,
+          "planned_departure_s": 11357.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 11724.0,
+          "planned_departure_s": 11769.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 12053.0,
+          "planned_departure_s": 12098.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 12365.0,
+          "planned_departure_s": 12410.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 12694.0,
+          "planned_departure_s": 12739.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 13106.0,
+          "planned_departure_s": 13151.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 13351.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR126",
+      "type": "FR",
+      "release_s": 8617.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 8617.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 14042.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE127",
+      "type": "RE",
+      "release_s": 10202.0,
+      "occupancy": 169,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 10202.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 10502.0,
+          "planned_departure_s": 10768.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 11168.0,
+          "planned_departure_s": 11427.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 11811.0,
+          "planned_departure_s": 11944.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 12311.0,
+          "planned_departure_s": 12356.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 12640.0,
+          "planned_departure_s": 12685.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B2",
+          "planned_arrival_s": 12969.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC128",
+      "type": "IC",
+      "release_s": 7282.0,
+      "occupancy": 288,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 6868.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 7255.0,
+          "planned_departure_s": 7345.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 9272.0,
+          "planned_departure_s": 9531.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 10965.0,
+          "planned_departure_s": 11871.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 12406.0,
+          "planned_departure_s": 12496.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 12701.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE129",
+      "type": "RE",
+      "release_s": 7064.0,
+      "occupancy": 224,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7064.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 7264.0,
+          "planned_departure_s": 7309.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 7676.0,
+          "planned_departure_s": 8101.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 8385.0,
+          "planned_departure_s": 9270.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 9537.0,
+          "planned_departure_s": 9754.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 10038.0,
+          "planned_departure_s": 12371.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 12738.0,
+          "planned_departure_s": 12783.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 13167.0,
+          "planned_departure_s": 13212.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 13612.0,
+          "planned_departure_s": 13657.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 13957.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR130",
+      "type": "FR",
+      "release_s": 7244.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7244.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 14530.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE131",
+      "type": "RE",
+      "release_s": 7497.0,
+      "occupancy": 172,
+      "route": [
+        {
+          "node": "S9",
+          "planned_arrival_s": null,
+          "planned_departure_s": 7497.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 7697.0,
+          "planned_departure_s": 8212.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 8579.0,
+          "planned_departure_s": 9226.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 9510.0,
+          "planned_departure_s": 10181.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 10448.0,
+          "planned_departure_s": 12132.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 12416.0,
+          "planned_departure_s": 12864.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 13231.0,
+          "planned_departure_s": 13370.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 13754.0,
+          "planned_departure_s": 13900.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 14300.0,
+          "planned_departure_s": 14410.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S0",
+          "planned_arrival_s": 14710.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "IC132",
+      "type": "IC",
+      "release_s": 10623.0,
+      "occupancy": 255,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 10623.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 11348.0,
+          "planned_departure_s": 12193.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 13541.0,
+          "planned_departure_s": 13631.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 14007.0,
+          "planned_departure_s": 14097.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 14541.0,
+          "planned_departure_s": 14631.0,
+          "min_dwell_s": 90.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 14768.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE133",
+      "type": "RE",
+      "release_s": 10835.0,
+      "occupancy": 212,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 10835.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 11135.0,
+          "planned_departure_s": 11853.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 12253.0,
+          "planned_departure_s": 13814.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 14198.0,
+          "planned_departure_s": 14243.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 14610.0,
+          "planned_departure_s": 14655.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B1",
+          "planned_arrival_s": 14939.0,
+          "planned_departure_s": 14984.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "B2",
+          "planned_arrival_s": 15268.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "FR134",
+      "type": "FR",
+      "release_s": 11503.0,
+      "occupancy": 0,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 11503.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": null,
+          "planned_departure_s": null,
+          "min_dwell_s": 0.0,
+          "commercial": false
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 16928.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    },
+    {
+      "code": "RE135",
+      "type": "RE",
+      "release_s": 13088.0,
+      "occupancy": 98,
+      "route": [
+        {
+          "node": "S0",
+          "planned_arrival_s": null,
+          "planned_departure_s": 13088.0,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        },
+        {
+          "node": "S1",
+          "planned_arrival_s": 13388.0,
+          "planned_departure_s": 13654.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S2",
+          "planned_arrival_s": 14054.0,
+          "planned_departure_s": 14313.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S3",
+          "planned_arrival_s": 14697.0,
+          "planned_departure_s": 14830.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S4",
+          "planned_arrival_s": 15197.0,
+          "planned_departure_s": 15300.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S5",
+          "planned_arrival_s": 15584.0,
+          "planned_departure_s": 15681.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S6",
+          "planned_arrival_s": 15948.0,
+          "planned_departure_s": 16051.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S7",
+          "planned_arrival_s": 16335.0,
+          "planned_departure_s": 16468.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S8",
+          "planned_arrival_s": 16835.0,
+          "planned_departure_s": 16908.0,
+          "min_dwell_s": 45.0,
+          "commercial": true
+        },
+        {
+          "node": "S9",
+          "planned_arrival_s": 17108.0,
+          "planned_departure_s": null,
+          "min_dwell_s": 60.0,
+          "commercial": true
+        }
+      ]
+    }
+  ],
+  "generator": {
+    "mode": "railway",
+    "size": "medium",
+    "n_vehicles": null,
+    "perturbation": "medium",
+    "seed": 42,
+    "name": "Railway medium \u2013 line with branch"
+  }
+}

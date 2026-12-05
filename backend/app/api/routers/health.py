@@ -1,0 +1,18 @@
+from fastapi import APIRouter, Depends
+from sqlalchemy import text
+from sqlalchemy.orm import Session
+
+from app import __version__
+from app.api.deps import get_db
+
+router = APIRouter(tags=["health"])
+
+
+@router.get("/health")
+def health(db: Session = Depends(get_db)) -> dict:
+    try:
+        db.execute(text("SELECT 1"))
+        db_ok = "ok"
+    except Exception:  # noqa: BLE001
+        db_ok = "error"
+    return {"status": "ok", "version": __version__, "db": db_ok}

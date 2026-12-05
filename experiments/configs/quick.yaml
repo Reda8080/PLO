@@ -1,0 +1,8 @@
+title: Quick benchmark (MVP smoke) — DHHO vs FCFS, standard HHO, GA
+algorithms: [fcfs, hho, ga, dhho]
+repetitions: 5
+max_evals: 2000
+base_seed: 1000
+datasets:
+  - file: data/samples/railway_small.json
+  - file: data/samples/urban_small.json
